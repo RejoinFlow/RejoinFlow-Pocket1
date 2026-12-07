@@ -13,6 +13,7 @@ static unsigned configuration_calls,start_calls;
 static unsigned imu_notices;
 static bool visible_home;
 bool cb_display_home_can_standby(void){return visible_home;}
+unsigned cb_ambient_reading_level(void){return 0;}
 void cb_imu_leave_standby(void){assert(!cb_pm_standby_pending());imu_notices++;}
 #endif
 atomic_bool cb_record_active,cb_audio_unsaved,cb_display_busy,cb_reconfiguring;
