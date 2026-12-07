@@ -10,3 +10,7 @@ firmware/continue-board/sdkconfig.old
 *.map
 .env
 .env.*
+
+.venv/
+*.egg-info/
+*.sqlite3
