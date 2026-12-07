@@ -1,5 +1,7 @@
 # V3 焊接式 SD NAND 工程样板
 
+本页描述通用工程样板。2026-12-07 到板的 V3.2 采用独立接线与供电配置，使用[对应板卡手册](continue-2026-12-07-v3_2.md)识别按键与选择镜像。
+
 ## 原理图和布板
 
 用带控制器、支持 3.3 V SD/SPI 的工业级 SD NAND 作为板载存储。4 GB（32 Gb）pSLC 可作为首版验证容量。录音为单声道 16 kHz 16 bit PCM，128 个 60 秒槽的原音峰值约 246 MB，余量用于书库、字库和文件系统。BOM 锁定前按拟用料号核对 SPI、供电、掉电行为、控制器磨损管理及交期。[MK STPA 工业 pSLC SD NAND 数据手册](https://www.sd-nand.com/datasheet/MK%C2%A0SD%C2%A0NAND-STPA%20Industrial%C2%A0Grade%C2%A0pSLC%288_16_32_Gb%29%C2%A0Datasheet%C2%A0202305%C2%A0Rev%C2%A01.0.pdf)

@@ -2,6 +2,16 @@
 
 Pocket1 是一台基于 ESP32-S3 的墨水屏设备。你可以读书、录下想法，也可以通过接收端浏览知乎选题，在「看山」里按住 REC 提问，再查看转写和回答。
 
+## 辨认板型
+
+| 板型 | 接线和构建说明 |
+| --- | --- |
+| V3 可拆卸 TF 卡版 | 本仓库构建选择 `-Board v3-non-touch` |
+| V3 焊接式 SD NAND 工程样板 | [通用样板接线与构建](hardware/boards/continue-v3-non-touch-sd-nand.md) |
+| 2026-12-07 V3.2 样板 | [实体按键、ESP32-S3 引脚、供电、存储与验收](hardware/boards/continue-2026-12-07-v3_2.md) |
+
+V3.2 实机使用 1.0.321 的专用适配候选。它与 V3 焊接式样板共用业务型号，板上引脚和供电构建配置各有对应版本。查 PCB 版本后再选镜像。
+
 ## 设备上能做什么
 
 | 入口 | 用法 |
@@ -33,7 +43,7 @@ Pocket1 是一台基于 ESP32-S3 的墨水屏设备。你可以读书、录下�
 
 ## 构建 V3
 
-准备 Windows PowerShell 7、Node.js 22 和 ESP-IDF 5.5.4 的 Windows 工具链。将下列两个工具链路径替换为本机实际目录。日常使用可拆卸 TF 卡的 V3 选 `v3-non-touch`。焊接 SD NAND 的工程板使用独立的 `v3-non-touch-sd-nand` 配置。[硬件说明](hardware/boards/continue-v3-non-touch-sd-nand.md)
+准备 Windows PowerShell 7、Node.js 22 和 ESP-IDF 5.5.4 的 Windows 工具链。将下列两个工具链路径替换为本机实际目录。日常使用可拆卸 TF 卡的 V3 选 `v3-non-touch`，旧焊接式 SD NAND 工程样板选 `v3-non-touch-sd-nand`。V3.2 的专用构建与适用范围见[板卡手册](hardware/boards/continue-2026-12-07-v3_2.md)。
 
 ```powershell
 $IdfPath = 'D:/esp-idf/.espressif/v5.5.4/esp-idf'
