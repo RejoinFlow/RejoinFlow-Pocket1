@@ -2,15 +2,9 @@
 
 Pocket1 是一台基于 ESP32-S3 的墨水屏设备。你可以读书、录下想法，也可以通过接收端浏览知乎选题，在「看山」里按住 REC 提问，再查看转写和回答。
 
-## 辨认板型
+## 通用板型
 
-| 板型 | 接线和构建说明 |
-| --- | --- |
-| V3 可拆卸 TF 卡版 | 本仓库构建选择 `-Board v3-non-touch` |
-| V3 焊接式 SD NAND 工程样板 | [通用样板接线与构建](hardware/boards/continue-v3-non-touch-sd-nand.md) |
-| 2026-12-07 V3.2 样板 | [实体按键、ESP32-S3 引脚、供电、存储与验收](hardware/boards/continue-2026-12-07-v3_2.md) |
-
-V3.2 实机使用 1.0.321 的专用适配候选。它与 V3 焊接式样板共用业务型号，板上引脚和供电构建配置各有对应版本。查 PCB 版本后再选镜像。
+**Pocket1 V3.2（焊接式 SD NAND 工程样板）**是后续的通用板型，对应 2026-12-07 的 `SchematicV3_2` 样板。实体按键、ESP32-S3 引脚、屏幕供电、存储、镜像选择和验收统一查阅 [V3.2 板卡手册](hardware/boards/continue-2026-12-07-v3_2.md)。
 
 ## 设备上能做什么
 
@@ -43,16 +37,27 @@ V3.2 实机使用 1.0.321 的专用适配候选。它与 V3 焊接式样板共�
 
 ## 构建 V3
 
-准备 Windows PowerShell 7、Node.js 22 和 ESP-IDF 5.5.4 的 Windows 工具链。将下列两个工具链路径替换为本机实际目录。日常使用可拆卸 TF 卡的 V3 选 `v3-non-touch`，旧焊接式 SD NAND 工程样板选 `v3-non-touch-sd-nand`。V3.2 的专用构建与适用范围见[板卡手册](hardware/boards/continue-2026-12-07-v3_2.md)。
+准备 Windows PowerShell 7、Node.js 22 和 ESP-IDF 5.5.4 的 Windows 工具链，并把路径设为本机实际目录。
 
 ```powershell
 $IdfPath = 'D:/esp-idf/.espressif/v5.5.4/esp-idf'
 $ToolsPath = 'C:/Espressif/tools'
+```
+
+### V3.2 通用板型
+
+V3.2 实机试刷使用 **1.0.321 私有适配候选**。用该候选的 `build-pwa.ps1` 配合 `-Board v3_2` 构建，步骤和镜像核对见 [V3.2 板卡手册](hardware/boards/continue-2026-12-07-v3_2.md#构建与更新)。
+
+### 旧版本维护
+
+本仓库 `main` 的 **1.0.319** 构建用于维护旧版本。可拆卸 TF 卡版选 `v3-non-touch`，早期 SD NAND 配置选 `v3-non-touch-sd-nand`。处理这些镜像时先核对 PCB 和原构建配置。
+
+```powershell
 node scripts/generate-contract.mjs --check
 ./firmware/continue-board/build-pwa.ps1 -Board v3-non-touch -Ota -IdfPath $IdfPath -ToolsPath $ToolsPath
 ```
 
-默认构建目录为 `firmware/continue-board/build/idf-ota-v3-non-touch/`。Windows 路径过长时，给脚本传入较短的绝对路径 `-BuildDirectory`。输出包括 `continue_board.bin`、分区表、阅读字库和内存报告。现有已绑定设备的正式升级使用匹配板型的签名包。官方公钥保留在固件中用于验签，构建命令只生成本地文件。
+上例输出到 `firmware/continue-board/build/idf-ota-v3-non-touch/`，包含 `continue_board.bin`、分区表、阅读字库和内存报告。Windows 路径过长时，传入较短的绝对路径 `-BuildDirectory`。现有已绑定设备的正式升级使用匹配 PCB 的签名包。官方公钥保留在固件中用于验签。
 
 ## 验证
 

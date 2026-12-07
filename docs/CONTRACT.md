@@ -435,7 +435,7 @@ V3 的屏幕休眠保留当前像素。下一次需要显示时重新建立物�
 
 USB `status.storage.coldInsertionOnly` 在此能力可用时为 false。新增可选 `tfAutoProbe` 和 `recordingPools`。后者按 `tf`、`internalFiles` 和 `internalRaw` 分别给出 `state`、`freeSlots`、`pending`、`reserved`，帮助区分媒体离线、索引、计数、提交故障、空间不足和槽满。现有聚合槽位与书籍接口保持兼容。诊断不返回原音、书籍正文或凭据。
 
-焊接式 SD NAND 工程样板使用独立设备及固件镜像标识 `continue-v3-non-touch-sd-nand`。其下发书籍与容量接口沿用 `tf` 存储标识。USB 状态额外报告 `storage.tfRemovable=false`，`fixed_sd_mount_failed` 与 `fixed_sd_io_error` 表明板载存储故障。现有 TF 设备可省略 `tfRemovable` 并沿用原有状态。样板只挂载已预置的 FAT32，挂载和重试流程均禁用自动格式化。
+Pocket1 1.0.319 的早期 SD NAND 构建使用设备及固件镜像标识 `continue-v3-non-touch-sd-nand`。其下发书籍与容量接口沿用 `tf` 存储标识。USB 状态额外报告 `storage.tfRemovable=false`，`fixed_sd_mount_failed` 与 `fixed_sd_io_error` 表明板载存储故障。现有 TF 设备可省略 `tfRemovable` 并沿用原有状态。该构建只挂载已预置的 FAT32，挂载和重试流程均禁用自动格式化。当前通用板型 V3.2 沿用这一业务标识，其固件候选的文件系统和实际 PCB 核对方法见 [V3.2 板卡手册](../hardware/boards/continue-2026-12-07-v3_2.md#屏幕供电和存储)。
 
 支持 DMA 保护的 V3 可选报告 `storage.tfMount`。字段 `stage` 表示最近一次挂载推进到的阶段，`attempts` 为本次启动的尝试计数，`espError` 为原始 ESP 状态码，适用时 `fatResult` 为 FatFs 检查结果。固件仍以 `tfState` 表示卷可用性。可拔卡 V3 的挂载调用失败时报告既有状态 `initialization_failed`。卡座没有在位检测输入，握手超时只能表明探测失败。成功挂载后，卷读取失败报告 `io_error_or_removed`，读出不受支持的卷类型才报告 `unsupported_format_use_fat32`。旧固件的 `mount_failed_use_fat32` 表示挂载失败，具体原因待核对。
 
