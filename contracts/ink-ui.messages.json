@@ -1,0 +1,2938 @@
+{
+  "看山": {
+    "zh-CN": "看山",
+    "en": "Kanshan"
+  },
+  "按住 REC 向看山提问": {
+    "zh-CN": "按住 REC 向看山提问",
+    "en": "Hold REC to ask Kanshan"
+  },
+  "Action 打开最近对话": {
+    "zh-CN": "Action 打开最近对话",
+    "en": "Action opens the latest chat"
+  },
+  "Action 载入全文": {
+    "zh-CN": "Action 载入全文",
+    "en": "Action to load the full chat"
+  },
+  "松开后先显示你的话": {
+    "zh-CN": "松开后先显示你的话",
+    "en": "Release to see your transcript"
+  },
+  "等待写入 Obsidian": {
+    "zh-CN": "等待写入 Obsidian",
+    "en": "Waiting to write to Obsidian"
+  },
+  "已写入 Obsidian": {
+    "zh-CN": "已写入 Obsidian",
+    "en": "Written to Obsidian"
+  },
+  "写入受阻 · 记录已保留": {
+    "zh-CN": "写入受阻 · 记录已保留",
+    "en": "Write blocked · Recording kept"
+  },
+  "正在准备批注": {
+    "zh-CN": "正在准备批注",
+    "en": "Preparing note"
+  },
+  "批注录音中 · 松开 REC 结束": {
+    "zh-CN": "批注录音中 · 松开 REC 结束",
+    "en": "Recording note · Release REC to finish"
+  },
+  "批注录音中 · 按 REC 结束": {
+    "zh-CN": "批注录音中 · 按 REC 结束",
+    "en": "Recording note · Press REC to finish"
+  },
+  "正在保存批注": {
+    "zh-CN": "正在保存批注",
+    "en": "Saving note"
+  },
+  "录音通道正在使用": {
+    "zh-CN": "录音通道正在使用",
+    "en": "Recorder in use"
+  },
+  "松开按键后重试": {
+    "zh-CN": "松开按键后重试",
+    "en": "Release the buttons and try again"
+  },
+  "设备正在更新设置": {
+    "zh-CN": "设备正在更新设置",
+    "en": "Device settings are being saved"
+  },
+  "设置完成后重新按住 REC": {
+    "zh-CN": "设置完成后重新按住 REC",
+    "en": "Hold REC again after setup"
+  },
+  "录音归属未就绪": {
+    "zh-CN": "录音归属未就绪",
+    "en": "Recording owner unavailable"
+  },
+  "请在设备设置中检查连接": {
+    "zh-CN": "请在设备设置中检查连接",
+    "en": "Check the connection in device settings"
+  },
+  "批注": {
+    "zh-CN": "批注",
+    "en": "Notes"
+  },
+  "已缓存": {
+    "zh-CN": "已缓存",
+    "en": "cached"
+  },
+  "批注已存设备": {
+    "zh-CN": "批注已存设备",
+    "en": "Note saved on device"
+  },
+  "选择首页卡片": {
+    "zh-CN": "选择首页卡片",
+    "en": "Choose Home card"
+  },
+  "打开书架": {
+    "zh-CN": "打开书架",
+    "en": "Open bookshelf"
+  },
+  "继续阅读": {
+    "zh-CN": "继续阅读",
+    "en": "Continue reading"
+  },
+  "已存设备 · 等待同步": {
+    "zh-CN": "已存设备 · 等待同步",
+    "en": "Saved to device · Waiting to sync"
+  },
+  "Action · 上传原书到私人书架": {
+    "zh-CN": "Action · 上传原书到私人书架",
+    "en": "Action: upload original book"
+  },
+  "Action · 仅上传已安装书页": {
+    "zh-CN": "Action · 仅上传已安装书页",
+    "en": "Action: upload installed pages"
+  },
+  "设备正忙，请稍后重试": {
+    "zh-CN": "设备正忙，请稍后重试",
+    "en": "Device busy. Please retry shortly."
+  },
+  "手机配网未启动，请重试": {
+    "zh-CN": "手机配网未启动，请重试",
+    "en": "Phone setup did not start. Please retry."
+  },
+  "已追加到这篇 Spark": {
+    "zh-CN": "已追加到这篇 Spark",
+    "en": "Added to this Spark"
+  },
+  "已保存到 Sparks": {
+    "zh-CN": "已保存到 Sparks",
+    "en": "Saved to Sparks"
+  },
+  "编辑器已打开 · 已定位原处": {
+    "zh-CN": "编辑器已打开 · 已定位原处",
+    "en": "Editor open · Position confirmed"
+  },
+  "原稿已打开 · 原位置已变化": {
+    "zh-CN": "原稿已打开 · 原位置已变化",
+    "en": "Document open · Position changed"
+  },
+  "结果未确认 · Action 核对": {
+    "zh-CN": "结果未确认 · Action 核对",
+    "en": "Unconfirmed · Action to check"
+  },
+  "未识别到语音，请重新提问": {
+    "zh-CN": "未识别到语音，请重新提问",
+    "en": "No speech · Ask again"
+  },
+  "正在转写": {
+    "zh-CN": "正在转写",
+    "en": "Transcribing"
+  },
+  "正在生成": {
+    "zh-CN": "正在生成",
+    "en": "Generating"
+  },
+  "AI 额度不足，请检查账户": {
+    "zh-CN": "AI 额度不足，请检查账户",
+    "en": "AI quota reached · Check account"
+  },
+  "AI 响应超时，提问已保存": {
+    "zh-CN": "AI 响应超时，提问已保存",
+    "en": "AI timed out · Question saved"
+  },
+  "AI 未能完成回复，原音已保存": {
+    "zh-CN": "AI 未能完成回复，原音已保存",
+    "en": "AI reply could not finish. Audio is saved."
+  },
+  "AI 暂无回复，原音已保存": {
+    "zh-CN": "AI 暂无回复，原音已保存",
+    "en": "No AI reply · Audio saved"
+  },
+  "AI 服务暂不可用，请稍后重试": {
+    "zh-CN": "AI 服务暂不可用，请稍后重试",
+    "en": "AI service unavailable · Try later"
+  },
+  "AI 凭据失效，请检查设置": {
+    "zh-CN": "AI 凭据失效，请检查设置",
+    "en": "AI authorization failed · Check settings"
+  },
+  "管理": {
+    "zh-CN": "管理",
+    "en": "Manage"
+  },
+  "单击 Action 开始 · Back 退出": {
+    "zh-CN": "单击 Action 开始 · Back 退出",
+    "en": "Tap Action to start · Back to exit"
+  },
+  "电脑听写 · 正在录音": {
+    "zh-CN": "电脑听写 · 正在录音",
+    "en": "Computer dictation · Recording"
+  },
+  "电脑听写 · 等待转写": {
+    "zh-CN": "电脑听写 · 等待转写",
+    "en": "Computer dictation · Processing"
+  },
+  "保持电脑输入框焦点": {
+    "zh-CN": "保持电脑输入框焦点",
+    "en": "Keep the same input focused"
+  },
+  "单击 Action 结束录音": {
+    "zh-CN": "单击 Action 结束录音",
+    "en": "Tap Action to stop recording"
+  },
+  "单击 Action 结束 · Back 取消": {
+    "zh-CN": "单击 Action 结束 · Back 取消",
+    "en": "Tap Action to finish · Back to cancel"
+  },
+  "保存中": {
+    "zh-CN": "保存中",
+    "en": "Saving"
+  },
+  "待上传": {
+    "zh-CN": "待上传",
+    "en": "Pending upload"
+  },
+  "处理中": {
+    "zh-CN": "处理中",
+    "en": "Processing"
+  },
+  "我的内容": {
+    "zh-CN": "我的内容",
+    "en": "My content"
+  },
+  "内容尚未同步": {
+    "zh-CN": "内容尚未同步",
+    "en": "Content not synced yet"
+  },
+  "连接后，你的记录和待办": {
+    "zh-CN": "连接后，你的记录和待办",
+    "en": "When connected, your notes and tasks"
+  },
+  "会出现在这里。": {
+    "zh-CN": "会出现在这里。",
+    "en": "will appear here."
+  },
+  "续行": {
+    "zh-CN": "续行",
+    "en": "Continue"
+  },
+  "续行 continue": {
+    "zh-CN": "续行 continue",
+    "en": "Continue"
+  },
+  "想法漫游": {
+    "zh-CN": "想法漫游",
+    "en": "Ideas to revisit"
+  },
+  "留住此刻的一句话": {
+    "zh-CN": "留住此刻的一句话",
+    "en": "Keep a thought"
+  },
+  "故事的开头、还没想通的问题，": {
+    "zh-CN": "故事的开头、还没想通的问题，",
+    "en": "A story, a question,"
+  },
+  "都会在这里与你重逢。": {
+    "zh-CN": "都会在这里与你重逢。",
+    "en": "ready when you return."
+  },
+  "故事的开头、还没想通的问题，都会在这里与你重逢。": {
+    "zh-CN": "故事的开头、还没想通的问题，都会在这里与你重逢。",
+    "en": "A story, a question, ready when you return."
+  },
+  "AI 对话": {
+    "zh-CN": "AI 对话",
+    "en": "AI conversation"
+  },
+  "AI 帮助": {
+    "zh-CN": "AI 帮助",
+    "en": "AI help"
+  },
+  "AI 帮助 · 当前笔记": {
+    "zh-CN": "AI 帮助 · 当前笔记",
+    "en": "AI help · This note"
+  },
+  "AI 讨论 · 当前笔记": {
+    "zh-CN": "AI 讨论 · 当前笔记",
+    "en": "AI chat · This note"
+  },
+  "AI请求已排队": {
+    "zh-CN": "AI请求已排队",
+    "en": "AI request queued"
+  },
+  "AI请求未确认": {
+    "zh-CN": "AI请求未确认",
+    "en": "AI request unconfirmed"
+  },
+  "AI需要连接电脑": {
+    "zh-CN": "AI需要连接电脑",
+    "en": "Connect to a computer for AI"
+  },
+  "Action 选择分类": {
+    "zh-CN": "Action 选择分类",
+    "en": "Action: choose category"
+  },
+  "Action 重试 · Back 返回书架": {
+    "zh-CN": "Action 重试 · Back 返回书架",
+    "en": "Action: retry · Back: shelf"
+  },
+  "Action返回 · Back取消": {
+    "zh-CN": "Action返回 · Back取消",
+    "en": "Action: return · Back: cancel"
+  },
+  "Action进入二次确认": {
+    "zh-CN": "Action进入二次确认",
+    "en": "Action: review deletion"
+  },
+  "Back 取消 / 返回": {
+    "zh-CN": "Back 取消 / 返回",
+    "en": "Back: cancel / return"
+  },
+  "Back 返回 · 原文保留": {
+    "zh-CN": "Back 返回 · 原文保留",
+    "en": "Back: return · Original kept"
+  },
+  "Back 返回阅读菜单": {
+    "zh-CN": "Back 返回阅读菜单",
+    "en": "Back: reading menu"
+  },
+  "Back 返回，不重复发送": {
+    "zh-CN": "Back 返回，不重复发送",
+    "en": "Back: return, do not resend"
+  },
+  "REC 新建笔记 · Back 结束": {
+    "zh-CN": "REC 新建笔记 · Back 结束",
+    "en": "REC: new note · Back: exit"
+  },
+  "REC 记下第一个想法": {
+    "zh-CN": "REC 记下第一个想法",
+    "en": "REC: capture your first idea"
+  },
+  "USB 更新": {
+    "zh-CN": "USB 更新",
+    "en": "USB update"
+  },
+  "Vibe coding · 已填入": {
+    "zh-CN": "Vibe coding · 已填入",
+    "en": "Vibe coding · Inserted"
+  },
+  "Vibe coding · 文字输入": {
+    "zh-CN": "Vibe coding · 文字输入",
+    "en": "Vibe coding · Text input"
+  },
+  "Vibe coding · 暂未填入": {
+    "zh-CN": "Vibe coding · 暂未填入",
+    "en": "Vibe coding · Not inserted"
+  },
+  "Vibe coding · 正在录音": {
+    "zh-CN": "Vibe coding · 正在录音",
+    "en": "Vibe coding · Recording"
+  },
+  "Vibe coding · 正在转写": {
+    "zh-CN": "Vibe coding · 正在转写",
+    "en": "Vibe coding · Transcribing"
+  },
+  "Vibe coding · 草稿控制": {
+    "zh-CN": "Vibe coding · 草稿控制",
+    "en": "Vibe coding · Drafts"
+  },
+  "Vibe coding · 语音输入": {
+    "zh-CN": "Vibe coding · 语音输入",
+    "en": "Vibe coding · Voice input"
+  },
+  "Wi-Fi 未连": {
+    "zh-CN": "Wi-Fi 未连",
+    "en": "No Wi-Fi"
+  },
+  "Wi-Fi未连": {
+    "zh-CN": "Wi-Fi未连",
+    "en": "No Wi-Fi"
+  },
+  "上一条仍在打开": {
+    "zh-CN": "上一条仍在打开",
+    "en": "Previous note still opening"
+  },
+  "上传已暂停": {
+    "zh-CN": "上传已暂停",
+    "en": "Uploads paused"
+  },
+  "不可恢复 · Action确认": {
+    "zh-CN": "不可恢复 · Action确认",
+    "en": "Permanent · Action: confirm"
+  },
+  "书架": {
+    "zh-CN": "书架",
+    "en": "Bookshelf"
+  },
+  "书籍信息": {
+    "zh-CN": "书籍信息",
+    "en": "Book information"
+  },
+  "书籍已完整保存": {
+    "zh-CN": "书籍已完整保存",
+    "en": "Book saved in full"
+  },
+  "书籍数据或存储暂不可用": {
+    "zh-CN": "书籍数据或存储暂不可用",
+    "en": "Book or storage unavailable"
+  },
+  "书籍需要更新": {
+    "zh-CN": "书籍需要更新",
+    "en": "Book needs an update"
+  },
+  "仅从本设备移除": {
+    "zh-CN": "仅从本设备移除",
+    "en": "Remove from this device only"
+  },
+  "按键说明": {
+    "zh-CN": "按键说明",
+    "en": "Button guide"
+  },
+  "仅实体按键可修改设置": {
+    "zh-CN": "仅实体按键可修改设置",
+    "en": "Use device buttons to change settings"
+  },
+  "仅本地：新录音不上传": {
+    "zh-CN": "仅本地：新录音不上传",
+    "en": "Local only: no uploads"
+  },
+  "仍可在本机继续录音": {
+    "zh-CN": "仍可在本机继续录音",
+    "en": "You can still record locally"
+  },
+  "传输完成": {
+    "zh-CN": "传输完成",
+    "en": "Transfer complete"
+  },
+  "传输完成前请保持两台设备靠近": {
+    "zh-CN": "传输完成前请保持两台设备靠近",
+    "en": "Keep devices close until done"
+  },
+  "使用已配置模型整理，不会自动发送": {
+    "zh-CN": "使用已配置模型整理，不会自动发送",
+    "en": "Uses your model; no automatic sending"
+  },
+  "侧键选择 · Action 确认": {
+    "zh-CN": "侧键选择 · Action 确认",
+    "en": "Sides: select · Action: confirm"
+  },
+  "保持原归属": {
+    "zh-CN": "保持原归属",
+    "en": "Keep current category"
+  },
+  "保留 · 7 天后提醒": {
+    "zh-CN": "保留 · 7 天后提醒",
+    "en": "Keep · Remind in 7 days"
+  },
+  "停止当前请求": {
+    "zh-CN": "停止当前请求",
+    "en": "Stop this request"
+  },
+  "先保存一个研究问题": {
+    "zh-CN": "先保存一个研究问题",
+    "en": "Save a research question first"
+  },
+  "先同步待传录音，再开始记录": {
+    "zh-CN": "先同步待传录音，再开始记录",
+    "en": "Sync pending audio before recording"
+  },
+  "先同步此条，再更改归属": {
+    "zh-CN": "先同步此条，再更改归属",
+    "en": "Sync this note before moving it"
+  },
+  "准备": {
+    "zh-CN": "准备",
+    "en": "Ready"
+  },
+  "准备更新": {
+    "zh-CN": "准备更新",
+    "en": "Ready to update"
+  },
+  "分享已取消": {
+    "zh-CN": "分享已取消",
+    "en": "Sharing cancelled"
+  },
+  "分享当前章节": {
+    "zh-CN": "分享当前章节",
+    "en": "Share this chapter"
+  },
+  "分享整本书": {
+    "zh-CN": "分享整本书",
+    "en": "Share this book"
+  },
+  "分类未保存，Action 重试": {
+    "zh-CN": "分类未保存，Action 重试",
+    "en": "Category not saved · Action: retry"
+  },
+  "切换原音保存方式": {
+    "zh-CN": "切换原音保存方式",
+    "en": "Audio storage"
+  },
+  "Action 删除本机录音": {
+    "zh-CN": "Action 删除本机录音",
+    "en": "Action · Delete local recording"
+  },
+  "删除未完成 · 请重试": {
+    "zh-CN": "删除未完成 · 请重试",
+    "en": "Delete incomplete · Try again"
+  },
+  "录音时间": {
+    "zh-CN": "录音时间",
+    "en": "Recorded"
+  },
+  "录音时间未知": {
+    "zh-CN": "录音时间未知",
+    "en": "Time unset"
+  },
+  "录音时长": {
+    "zh-CN": "录音时长",
+    "en": "Duration"
+  },
+  "原音已同步": {
+    "zh-CN": "原音已同步",
+    "en": "Audio synced"
+  },
+  "已转写": {
+    "zh-CN": "已转写",
+    "en": "Transcribed"
+  },
+  "正在同步原音": {
+    "zh-CN": "正在同步原音",
+    "en": "Syncing audio"
+  },
+  "删除整件事及原音": {
+    "zh-CN": "删除整件事及原音",
+    "en": "Delete item and audio"
+  },
+  "即将返回首页": {
+    "zh-CN": "即将返回首页",
+    "en": "Returning home"
+  },
+  "原列表将随同步更新": {
+    "zh-CN": "原列表将随同步更新",
+    "en": "The list will update after sync"
+  },
+  "原创小说 · 离线可读": {
+    "zh-CN": "原创小说 · 离线可读",
+    "en": "Original fiction · Read offline"
+  },
+  "原记录以电脑状态为准": {
+    "zh-CN": "原记录以电脑状态为准",
+    "en": "Check the original on your computer"
+  },
+  "原话保留 · 草稿尚未发表": {
+    "zh-CN": "原话保留 · 草稿尚未发表",
+    "en": "Original kept · Draft unpublished"
+  },
+  "原音仍在内存中": {
+    "zh-CN": "原音仍在内存中",
+    "en": "Audio is still in memory"
+  },
+  "原音已保存，Back 保持原归属": {
+    "zh-CN": "原音已保存，Back 保持原归属",
+    "en": "Audio saved · Back: keep category"
+  },
+  "取消永久删除": {
+    "zh-CN": "取消永久删除",
+    "en": "Cancel deletion"
+  },
+  "取消管理": {
+    "zh-CN": "取消管理",
+    "en": "Cancel"
+  },
+  "可以拔下 USB，继续使用": {
+    "zh-CN": "可以拔下 USB，继续使用",
+    "en": "You can unplug USB now"
+  },
+  "周一": {
+    "zh-CN": "周一",
+    "en": "Mon"
+  },
+  "周三": {
+    "zh-CN": "周三",
+    "en": "Wed"
+  },
+  "周二": {
+    "zh-CN": "周二",
+    "en": "Tue"
+  },
+  "周五": {
+    "zh-CN": "周五",
+    "en": "Fri"
+  },
+  "周六": {
+    "zh-CN": "周六",
+    "en": "Sat"
+  },
+  "周四": {
+    "zh-CN": "周四",
+    "en": "Thu"
+  },
+  "周日": {
+    "zh-CN": "周日",
+    "en": "Sun"
+  },
+  "回到首页后按REC，独立保存": {
+    "zh-CN": "回到首页后按REC，独立保存",
+    "en": "Go home, then REC for a new note"
+  },
+  "回复中": {
+    "zh-CN": "回复中",
+    "en": "Replying"
+  },
+  "回答自动回到本篇笔记": {
+    "zh-CN": "回答自动回到本篇笔记",
+    "en": "The reply will appear in this note"
+  },
+  "固件校验通过，设备已重启": {
+    "zh-CN": "固件校验通过，设备已重启",
+    "en": "Firmware verified; device restarted"
+  },
+  "在其他设备继续": {
+    "zh-CN": "在其他设备继续",
+    "en": "Continue elsewhere"
+  },
+  "备份、写入和校验均由电脑执行": {
+    "zh-CN": "备份、写入和校验均由电脑执行",
+    "en": "Your computer backs up and verifies"
+  },
+  "存储：云端优先": {
+    "zh-CN": "存储：云端优先",
+    "en": "Storage: cloud first"
+  },
+  "存储：仅本地": {
+    "zh-CN": "存储：仅本地",
+    "en": "Storage: local only"
+  },
+  "存储：已绑定电脑": {
+    "zh-CN": "存储：已绑定电脑",
+    "en": "Storage: paired computer"
+  },
+  "实时识别暂不可用": {
+    "zh-CN": "实时识别暂不可用",
+    "en": "Live transcription unavailable"
+  },
+  "实时转写中断 · 等待补传": {
+    "zh-CN": "实时转写中断 · 等待补传",
+    "en": "Live text interrupted · Sync pending"
+  },
+  "实时转写暂不可用 · 保留原音": {
+    "zh-CN": "实时转写暂不可用 · 保留原音",
+    "en": "No live text · Audio kept"
+  },
+  "实时进度请查看电脑": {
+    "zh-CN": "实时进度请查看电脑",
+    "en": "See progress on your computer"
+  },
+  "导入的书籍": {
+    "zh-CN": "导入的书籍",
+    "en": "Imported books"
+  },
+  "就这篇获取建议": {
+    "zh-CN": "就这篇获取建议",
+    "en": "Get advice on this note"
+  },
+  "左右继续浏览 · 随时开始下一段": {
+    "zh-CN": "左右继续浏览 · 随时开始下一段",
+    "en": "Sides: browse · Record anytime"
+  },
+  "左右选书": {
+    "zh-CN": "左右选书",
+    "en": "Sides: choose book"
+  },
+  "左右选书 · Action 阅读 · Back 首页": {
+    "zh-CN": "左右选书 · Action 阅读 · Back 首页",
+    "en": "Sides: choose · Action: read · Back: home"
+  },
+  "左右选择 · Action 打开 · Back 返回": {
+    "zh-CN": "左右选择 · Action 打开 · Back 返回",
+    "en": "Sides: select · Action: open · Back: return"
+  },
+  "左右选择 · Action 确认": {
+    "zh-CN": "左右选择 · Action 确认",
+    "en": "Sides: select · Action: confirm"
+  },
+  "左右选择 · Action 确认 · Back 跳过": {
+    "zh-CN": "左右选择 · Action 确认 · Back 跳过",
+    "en": "Sides: select · Action: confirm · Back: skip"
+  },
+  "左右选择 · Action 连接": {
+    "zh-CN": "左右选择 · Action 连接",
+    "en": "Sides: select · Action: connect"
+  },
+  "左右选择 · Action确认": {
+    "zh-CN": "左右选择 · Action确认",
+    "en": "Sides: select · Action: confirm"
+  },
+  "左右选择 · Action确认 · Back返回": {
+    "zh-CN": "左右选择 · Action确认 · Back返回",
+    "en": "Sides: select · Action: confirm · Back: exit"
+  },
+  "左右选记录 · Action 草稿 · 长按 Back 退出": {
+    "zh-CN": "左右选记录 · Action 草稿 · 长按 Back 退出",
+    "en": "Sides: notes · Action: draft · Hold Back: exit"
+  },
+  "已同步到电脑": {
+    "zh-CN": "已同步到电脑",
+    "en": "Synced to computer"
+  },
+  "已启动": {
+    "zh-CN": "已启动",
+    "en": "Started"
+  },
+  "已在电脑打开": {
+    "zh-CN": "已在电脑打开",
+    "en": "Opened on computer"
+  },
+  "已在目标设备打开": {
+    "zh-CN": "已在目标设备打开",
+    "en": "Opened on target device"
+  },
+  "已处理，正在同步": {
+    "zh-CN": "已处理，正在同步",
+    "en": "Done · Syncing"
+  },
+  "已完整保存到设备": {
+    "zh-CN": "已完整保存到设备",
+    "en": "Saved in full on this device"
+  },
+  "已收到按键，请稍候": {
+    "zh-CN": "已收到按键，请稍候",
+    "en": "Button received · Please wait"
+  },
+  "已送达，等待打开": {
+    "zh-CN": "已送达，等待打开",
+    "en": "Delivered · Awaiting open"
+  },
+  "并行研究": {
+    "zh-CN": "并行研究",
+    "en": "Research"
+  },
+  "开启后按 REC 说问题": {
+    "zh-CN": "开启后按 REC 说问题",
+    "en": "Then use REC to ask a question"
+  },
+  "开启语音讨论": {
+    "zh-CN": "开启语音讨论",
+    "en": "Start voice discussion"
+  },
+  "录音中 · 松开结束": {
+    "zh-CN": "录音中 · 松开结束",
+    "en": "Recording · Release to stop"
+  },
+  "Action 锁定 · 松开 REC 结束": {
+    "zh-CN": "Action 锁定 · 松开 REC 结束",
+    "en": "Action to lock · Release REC to stop"
+  },
+  "录音已锁定 · Action 发送": {
+    "zh-CN": "录音已锁定 · Action 发送",
+    "en": "Recording locked · Action to send"
+  },
+  "录音存储未就绪": {
+    "zh-CN": "录音存储未就绪",
+    "en": "Storage not ready"
+  },
+  "录音已保存到设备": {
+    "zh-CN": "录音已保存到设备",
+    "en": "Audio saved on device"
+  },
+  "最近录音": {
+    "zh-CN": "最近录音",
+    "en": "Recent recording"
+  },
+  "录音待同步": {
+    "zh-CN": "录音待同步",
+    "en": "Audio awaiting sync"
+  },
+  "录音未完成": {
+    "zh-CN": "录音未完成",
+    "en": "Recording incomplete"
+  },
+  "录音空间已满": {
+    "zh-CN": "录音空间已满",
+    "en": "Audio storage full"
+  },
+  "录音结束后上传转写": {
+    "zh-CN": "录音结束后上传转写",
+    "en": "Transcribe after recording"
+  },
+  "录音继续 · 实时文字暂不可用": {
+    "zh-CN": "录音继续 · 实时文字暂不可用",
+    "en": "Recording · No live text"
+  },
+  "待传 1 条": {
+    "zh-CN": "待传 1 条",
+    "en": "1 pending"
+  },
+  "待传 2 条": {
+    "zh-CN": "待传 2 条",
+    "en": "2 pending"
+  },
+  "待传 3/3 · 录音已满": {
+    "zh-CN": "待传 3/3 · 录音已满",
+    "en": "3/3 pending · Full"
+  },
+  "待办": {
+    "zh-CN": "待办",
+    "en": "To-do"
+  },
+  "待机": {
+    "zh-CN": "待机",
+    "en": "Standby"
+  },
+  "待机时刻": {
+    "zh-CN": "待机时刻",
+    "en": "Standby"
+  },
+  "已唤醒": {
+    "zh-CN": "已唤醒",
+    "en": "Awake"
+  },
+  "待校时": {
+    "zh-CN": "待校时",
+    "en": "Sync"
+  },
+  "思考中": {
+    "zh-CN": "思考中",
+    "en": "Thinking"
+  },
+  "想到什么，接着说。": {
+    "zh-CN": "想到什么，接着说。",
+    "en": "Keep your thoughts flowing."
+  },
+  "我的书架": {
+    "zh-CN": "我的书架",
+    "en": "My bookshelf"
+  },
+  "正在读取书架": {
+    "zh-CN": "正在读取书架",
+    "en": "Loading bookshelf"
+  },
+  "TF 卡未就绪": {
+    "zh-CN": "TF 卡未就绪",
+    "en": "TF card not ready"
+  },
+  "内置书籍": {
+    "zh-CN": "内置书籍",
+    "en": "Included book"
+  },
+  "设备存储": {
+    "zh-CN": "设备存储",
+    "en": "Device storage"
+  },
+  "TF 卡": {
+    "zh-CN": "TF 卡",
+    "en": "TF card"
+  },
+  "手机配网": {
+    "zh-CN": "手机配网",
+    "en": "Wi-Fi setup"
+  },
+  "把想法留在手边": {
+    "zh-CN": "把想法留在手边",
+    "en": "Keep ideas close"
+  },
+  "持续录音 · 单击停止": {
+    "zh-CN": "持续录音 · 单击停止",
+    "en": "Recording · Tap to stop"
+  },
+  "指示灯亮起后开始说话": {
+    "zh-CN": "指示灯亮起后开始说话",
+    "en": "Speak when the light turns on"
+  },
+  "按住 REC，先记下此刻的想法。": {
+    "zh-CN": "按住 REC，先记下此刻的想法。",
+    "en": "Hold REC to capture a thought."
+  },
+  "接收服务连通后自动上传": {
+    "zh-CN": "接收服务连通后自动上传",
+    "en": "Uploads when the receiver is ready"
+  },
+  "接收确认后释放本机原音": {
+    "zh-CN": "接收确认后释放本机原音",
+    "en": "Release audio after receipt"
+  },
+  "接收端在线": {
+    "zh-CN": "接收端在线",
+    "en": "Receiver online"
+  },
+  "切换全屏": {
+    "zh-CN": "切换全屏",
+    "en": "Toggle fullscreen"
+  },
+  "回看本次批注": {
+    "zh-CN": "回看本次批注",
+    "en": "Review this annotation"
+  },
+  "接收附近的书籍": {
+    "zh-CN": "接收附近的书籍",
+    "en": "Receive nearby books"
+  },
+  "接收：已绑定电脑": {
+    "zh-CN": "接收：已绑定电脑",
+    "en": "Receiver: computer"
+  },
+  "接收：我的云工作区": {
+    "zh-CN": "接收：我的云工作区",
+    "en": "Receiver: cloud workspace"
+  },
+  "接续未确认，请返回重试": {
+    "zh-CN": "接续未确认，请返回重试",
+    "en": "Handoff unconfirmed · Return to retry"
+  },
+  "提问中 · 松开发送": {
+    "zh-CN": "提问中 · 松开发送",
+    "en": "Asking · Release to send"
+  },
+  "收起 · 电脑保留": {
+    "zh-CN": "收起 · 电脑保留",
+    "en": "Hide · Keep on computer"
+  },
+  "收起这件事": {
+    "zh-CN": "收起这件事",
+    "en": "Hide this item"
+  },
+  "整理 / 更新接续卡": {
+    "zh-CN": "整理 / 更新接续卡",
+    "en": "Update continuation card"
+  },
+  "整理接续卡": {
+    "zh-CN": "整理接续卡",
+    "en": "Organize continuation card"
+  },
+  "无待传录音": {
+    "zh-CN": "无待传录音",
+    "en": "No pending audio"
+  },
+  "普通录音只记录原话": {
+    "zh-CN": "普通录音只记录原话",
+    "en": "REC keeps your original words"
+  },
+  "暂停 / 恢复上传": {
+    "zh-CN": "暂停 / 恢复上传",
+    "en": "Pause / resume uploads"
+  },
+  "暂时无法分享": {
+    "zh-CN": "暂时无法分享",
+    "en": "Sharing unavailable"
+  },
+  "暂时无法开始录音": {
+    "zh-CN": "暂时无法开始录音",
+    "en": "Cannot start recording"
+  },
+  "暂时无法打开这本书": {
+    "zh-CN": "暂时无法打开这本书",
+    "en": "Cannot open this book"
+  },
+  "暂未确认打开": {
+    "zh-CN": "暂未确认打开",
+    "en": "Opening not confirmed"
+  },
+  "更多": {
+    "zh-CN": "更多",
+    "en": "More"
+  },
+  "更新已完成": {
+    "zh-CN": "更新已完成",
+    "en": "Update complete"
+  },
+  "更新期间，此画面会保留": {
+    "zh-CN": "更新期间，此画面会保留",
+    "en": "This screen stays during the update"
+  },
+  "有原音未保存，请保持供电": {
+    "zh-CN": "有原音未保存，请保持供电",
+    "en": "Unsaved audio · Keep power on"
+  },
+  "有待传录音，请先安全保存": {
+    "zh-CN": "有待传录音，请先安全保存",
+    "en": "Pending audio · Save it first"
+  },
+  "未绑定服务": {
+    "zh-CN": "未绑定服务",
+    "en": "No service"
+  },
+  "未能打开记录": {
+    "zh-CN": "未能打开记录",
+    "en": "Could not open note"
+  },
+  "未配网": {
+    "zh-CN": "未配网",
+    "en": "No Wi-Fi setup"
+  },
+  "未配置语音识别": {
+    "zh-CN": "未配置语音识别",
+    "en": "Transcription not configured"
+  },
+  "未配置语音识别 · 保留原音": {
+    "zh-CN": "未配置语音识别 · 保留原音",
+    "en": "No transcription setup · Audio kept"
+  },
+  "本书已保存在设备，离线可读": {
+    "zh-CN": "本书已保存在设备，离线可读",
+    "en": "Saved on this device for offline reading"
+  },
+  "本次内容尚未确认保存": {
+    "zh-CN": "本次内容尚未确认保存",
+    "en": "This recording is not yet saved"
+  },
+  "本页无正文，AI 仅保留页码": {
+    "zh-CN": "本页无正文，AI 仅保留页码",
+    "en": "No text here; AI keeps the page number only"
+  },
+  "松开侧键 · Action 确认 · Back 取消": {
+    "zh-CN": "松开侧键 · Action 确认 · Back 取消",
+    "en": "Release side · Action: enter · Back: cancel"
+  },
+  "查看正文": {
+    "zh-CN": "查看正文",
+    "en": "Read note"
+  },
+  "核对双方相同的 6 位数字": {
+    "zh-CN": "核对双方相同的 6 位数字",
+    "en": "Check the same 6 digits on both devices"
+  },
+  "检查文字后自行发送 · REC 继续": {
+    "zh-CN": "检查文字后自行发送 · REC 继续",
+    "en": "Review and send yourself · REC: continue"
+  },
+  "正在传输": {
+    "zh-CN": "正在传输",
+    "en": "Transferring"
+  },
+  "正在准备录音…": {
+    "zh-CN": "正在准备录音…",
+    "en": "Preparing to record…"
+  },
+  "正在准备选择页面": {
+    "zh-CN": "正在准备选择页面",
+    "en": "Preparing choices"
+  },
+  "正在准备，请稍候": {
+    "zh-CN": "正在准备，请稍候",
+    "en": "Preparing · Please wait"
+  },
+  "正在处理这件事": {
+    "zh-CN": "正在处理这件事",
+    "en": "Processing item"
+  },
+  "正在定位这条记录": {
+    "zh-CN": "正在定位这条记录",
+    "en": "Finding this note"
+  },
+  "正在打开电脑记录": {
+    "zh-CN": "正在打开电脑记录",
+    "en": "Opening note on computer"
+  },
+  "正在读取终端列表": {
+    "zh-CN": "正在读取终端列表",
+    "en": "Loading devices"
+  },
+  "正在连接语音识别…": {
+    "zh-CN": "正在连接语音识别…",
+    "en": "Connecting transcription…"
+  },
+  "此条正文还在同步，请稍候": {
+    "zh-CN": "此条正文还在同步，请稍候",
+    "en": "This note is still syncing"
+  },
+  "永久删除这件事": {
+    "zh-CN": "永久删除这件事",
+    "en": "Delete permanently"
+  },
+  "没有继续扫描或发送": {
+    "zh-CN": "没有继续扫描或发送",
+    "en": "Scanning and sending stopped"
+  },
+  "点中聊天框 · Action 填入 · Back 退出": {
+    "zh-CN": "点中聊天框 · Action 填入 · Back 退出",
+    "en": "Focus chat · Action: insert · Back: exit"
+  },
+  "点中聊天框，按 REC 说话 · Back 退出": {
+    "zh-CN": "点中聊天框，按 REC 说话 · Back 退出",
+    "en": "Focus chat · REC: speak · Back: exit"
+  },
+  "版本": {
+    "zh-CN": "版本",
+    "en": "Version"
+  },
+  "生成一份草稿": {
+    "zh-CN": "生成一份草稿",
+    "en": "Create a draft"
+  },
+  "电脑尚未连接": {
+    "zh-CN": "电脑尚未连接",
+    "en": "Computer not connected"
+  },
+  "电脑已收到请求": {
+    "zh-CN": "电脑已收到请求",
+    "en": "Computer received request"
+  },
+  "电脑：模型设置 → 保存 Key": {
+    "zh-CN": "电脑：模型设置 → 保存 Key",
+    "en": "Computer: model settings → Save key"
+  },
+  "电脑：笔记 → 创作推进": {
+    "zh-CN": "电脑：笔记 → 创作推进",
+    "en": "Computer: notes → Creative work"
+  },
+  "目录": {
+    "zh-CN": "目录",
+    "en": "Contents"
+  },
+  "短按用于选择条目或翻正文": {
+    "zh-CN": "短按用于选择条目或翻正文",
+    "en": "Tap to select items or turn pages"
+  },
+  "确认分享": {
+    "zh-CN": "确认分享",
+    "en": "Confirm sharing"
+  },
+  "移到 Action": {
+    "zh-CN": "移到 Action",
+    "en": "Move to Action"
+  },
+  "移到 Sparks": {
+    "zh-CN": "移到 Sparks",
+    "en": "Move to Sparks"
+  },
+  "稍后 · 30 天后提醒": {
+    "zh-CN": "稍后 · 30 天后提醒",
+    "en": "Later · Remind in 30 days"
+  },
+  "空间已满，请先同步待传录音": {
+    "zh-CN": "空间已满，请先同步待传录音",
+    "en": "Storage full · Sync pending audio first"
+  },
+  "笔记收件箱": {
+    "zh-CN": "笔记收件箱",
+    "en": "Note inbox"
+  },
+  "等待接收端": {
+    "zh-CN": "等待接收端",
+    "en": "Waiting receiver"
+  },
+  "等待接收端转写": {
+    "zh-CN": "等待接收端转写",
+    "en": "Awaiting transcription"
+  },
+  "等待文字…": {
+    "zh-CN": "等待文字…",
+    "en": "Waiting for text…"
+  },
+  "等待电脑启用语音输入": {
+    "zh-CN": "等待电脑启用语音输入",
+    "en": "Enable voice input on computer"
+  },
+  "等待电脑确认，请勿重试": {
+    "zh-CN": "等待电脑确认，请勿重试",
+    "en": "Awaiting computer · Do not retry"
+  },
+  "等待目标接收": {
+    "zh-CN": "等待目标接收",
+    "en": "Waiting for target"
+  },
+  "未联网 · 原音已保存": {
+    "zh-CN": "未联网 · 原音已保存",
+    "en": "Offline · Audio saved"
+  },
+  "联网后自动转写": {
+    "zh-CN": "联网后自动转写",
+    "en": "Transcribes when connected"
+  },
+  "转写完成后可在 Sparks 查看": {
+    "zh-CN": "转写完成后可在 Sparks 查看",
+    "en": "Find the transcript in Sparks"
+  },
+  "等待连接接收端": {
+    "zh-CN": "等待连接接收端",
+    "en": "Waiting for the receiver"
+  },
+  "等待联网转写": {
+    "zh-CN": "等待联网转写",
+    "en": "Transcribe when online"
+  },
+  "等待附近设备": {
+    "zh-CN": "等待附近设备",
+    "en": "Waiting for nearby device"
+  },
+  "管理未完成": {
+    "zh-CN": "管理未完成",
+    "en": "Action incomplete"
+  },
+  "绑定被拒绝": {
+    "zh-CN": "绑定被拒绝",
+    "en": "Pairing rejected"
+  },
+  "结束后转写，填入原聊天框": {
+    "zh-CN": "结束后转写，填入原聊天框",
+    "en": "Transcribe and insert when finished"
+  },
+  "结束语音讨论": {
+    "zh-CN": "结束语音讨论",
+    "en": "End voice discussion"
+  },
+  "结果稍后同步，尚未写入笔记": {
+    "zh-CN": "结果稍后同步，尚未写入笔记",
+    "en": "Results will sync; note not updated yet"
+  },
+  "继续创作": {
+    "zh-CN": "继续创作",
+    "en": "Keep creating"
+  },
+  "网络就绪后自动上传": {
+    "zh-CN": "网络就绪后自动上传",
+    "en": "Upload automatically when online"
+  },
+  "联网后可管理这件事": {
+    "zh-CN": "联网后可管理这件事",
+    "en": "Connect to manage this item"
+  },
+  "自定义页面 1": {
+    "zh-CN": "自定义页面 1",
+    "en": "Custom page 1"
+  },
+  "自定义页面 2": {
+    "zh-CN": "自定义页面 2",
+    "en": "Custom page 2"
+  },
+  "自定义页面 3": {
+    "zh-CN": "自定义页面 3",
+    "en": "Custom page 3"
+  },
+  "自定义页面 4": {
+    "zh-CN": "自定义页面 4",
+    "en": "Custom page 4"
+  },
+  "让每一个念头，": {
+    "zh-CN": "让每一个念头，",
+    "en": "Give every thought"
+  },
+  "记一个新想法": {
+    "zh-CN": "记一个新想法",
+    "en": "Capture a new idea"
+  },
+  "记录": {
+    "zh-CN": "记录",
+    "en": "Note"
+  },
+  "设备设置": {
+    "zh-CN": "设备设置",
+    "en": "Device settings"
+  },
+  "设置已保存": {
+    "zh-CN": "设置已保存",
+    "en": "Settings saved"
+  },
+  "设置未完成，请稍后重试": {
+    "zh-CN": "设置未完成，请稍后重试",
+    "en": "Settings failed · Try again"
+  },
+  "语音批注": {
+    "zh-CN": "语音批注",
+    "en": "Voice annotation"
+  },
+  "电脑显示写入和校验进度": {
+    "zh-CN": "电脑显示写入和校验进度",
+    "en": "See write and verify progress on your computer"
+  },
+  "重启后这里显示更新结果": {
+    "zh-CN": "重启后这里显示更新结果",
+    "en": "The result appears here after restart"
+  },
+  "请保持 USB 连接和供电": {
+    "zh-CN": "请保持 USB 连接和供电",
+    "en": "Keep USB connected and powered"
+  },
+  "请保持聊天框焦点 · Back 退出": {
+    "zh-CN": "请保持聊天框焦点 · Back 退出",
+    "en": "Keep chat focused · Back: exit"
+  },
+  "请先绑定云账户": {
+    "zh-CN": "请先绑定云账户",
+    "en": "Link a cloud account first"
+  },
+  "请先连接电脑": {
+    "zh-CN": "请先连接电脑",
+    "en": "Connect your computer first"
+  },
+  "请先配置 AI 模型": {
+    "zh-CN": "请先配置 AI 模型",
+    "en": "Set up an AI model first"
+  },
+  "请先配置独立云服务": {
+    "zh-CN": "请先配置独立云服务",
+    "en": "Set up cloud service first"
+  },
+  "请先配置电脑接收": {
+    "zh-CN": "请先配置电脑接收",
+    "en": "Set up computer receiver first"
+  },
+  "请勿断电，连接接收服务以保存": {
+    "zh-CN": "请勿断电，连接接收服务以保存",
+    "en": "Keep power on · Connect to save audio"
+  },
+  "请在另一台设备开始分享或接收": {
+    "zh-CN": "请在另一台设备开始分享或接收",
+    "en": "Start sharing on the other device"
+  },
+  "请在电脑检查模型与连接后重试": {
+    "zh-CN": "请在电脑检查模型与连接后重试",
+    "en": "Check model and connection on computer"
+  },
+  "请在电脑重新排版后再分享": {
+    "zh-CN": "请在电脑重新排版后再分享",
+    "en": "Reformat on computer before sharing"
+  },
+  "请在目标终端手动继续": {
+    "zh-CN": "请在目标终端手动继续",
+    "en": "Continue on the target device"
+  },
+  "请在续行中查看转写": {
+    "zh-CN": "请在续行中查看转写",
+    "en": "View transcription in Continue"
+  },
+  "请查看电脑提示 · 原音仍保留": {
+    "zh-CN": "请查看电脑提示 · 原音仍保留",
+    "en": "Check computer · Audio kept"
+  },
+  "请查看电脑，或再次尝试": {
+    "zh-CN": "请查看电脑，或再次尝试",
+    "en": "Check computer or try again"
+  },
+  "请查看错误信息后重试": {
+    "zh-CN": "请查看错误信息后重试",
+    "en": "Check the error and try again"
+  },
+  "请查看高亮的记录": {
+    "zh-CN": "请查看高亮的记录",
+    "en": "Check the highlighted note"
+  },
+  "请检查电脑后重试": {
+    "zh-CN": "请检查电脑后重试",
+    "en": "Check computer, then retry"
+  },
+  "请稍候，再打开这条": {
+    "zh-CN": "请稍候，再打开这条",
+    "en": "Wait, then open this note again"
+  },
+  "请等待保存或连接设置完成": {
+    "zh-CN": "请等待保存或连接设置完成",
+    "en": "Wait for saving or setup to finish"
+  },
+  "请连接电脑完成设备设置": {
+    "zh-CN": "请连接电脑完成设备设置",
+    "en": "Connect a computer to finish setup"
+  },
+  "转写未完成 · 原音已保留": {
+    "zh-CN": "转写未完成 · 原音已保留",
+    "en": "Transcription incomplete · Audio kept"
+  },
+  "返回": {
+    "zh-CN": "返回",
+    "en": "Back"
+  },
+  "返回书架后，可以选择其他书籍": {
+    "zh-CN": "返回书架后，可以选择其他书籍",
+    "en": "Go back to choose another book"
+  },
+  "还没有可接续的终端": {
+    "zh-CN": "还没有可接续的终端",
+    "en": "No devices available"
+  },
+  "还没有同步的内容": {
+    "zh-CN": "还没有同步的内容",
+    "en": "No synced content yet"
+  },
+  "这里还没有对话": {
+    "zh-CN": "这里还没有对话",
+    "en": "No conversations yet"
+  },
+  "进入 Vibe coding？": {
+    "zh-CN": "进入 Vibe coding？",
+    "en": "Enter Vibe coding?"
+  },
+  "连接后再按 Action": {
+    "zh-CN": "连接后再按 Action",
+    "en": "Connect, then press Action"
+  },
+  "连接暂未就绪 · 保留原音": {
+    "zh-CN": "连接暂未就绪 · 保留原音",
+    "en": "Not connected · Audio kept"
+  },
+  "连接电脑后，内容会出现在这里。": {
+    "zh-CN": "连接电脑后，内容会出现在这里。",
+    "en": "Content appears here after syncing."
+  },
+  "选择附近设备": {
+    "zh-CN": "选择附近设备",
+    "en": "Choose nearby device"
+  },
+  "都有下一次继续。": {
+    "zh-CN": "都有下一次继续。",
+    "en": "a place to continue."
+  },
+  "配网中，请在手机上继续": {
+    "zh-CN": "配网中，请在手机上继续",
+    "en": "Continue setup on your phone"
+  },
+  "长按 Action 对话 · Back 结束": {
+    "zh-CN": "长按 Action 对话 · Back 结束",
+    "en": "Hold Action: chat · Back: exit"
+  },
+  "长按 Action 继续对话": {
+    "zh-CN": "长按 Action 继续对话",
+    "en": "Hold Action to continue chatting"
+  },
+  "长按 Action，开始提问": {
+    "zh-CN": "长按 Action，开始提问",
+    "en": "Hold Action to ask a question"
+  },
+  "长按 REC 继续记录": {
+    "zh-CN": "长按 REC 继续记录",
+    "en": "Hold REC to keep recording"
+  },
+  "长按侧键可先浏览其他记录": {
+    "zh-CN": "长按侧键可先浏览其他记录",
+    "en": "Hold sides to browse other notes"
+  },
+  "长按左右键切换页面": {
+    "zh-CN": "长按左右键切换页面",
+    "en": "Hold sides to switch pages"
+  },
+  "长按左右键切页 · 短按电源回首页": {
+    "zh-CN": "长按左右键切页 · 短按电源回首页",
+    "en": "Hold sides: pages · Power: home"
+  },
+  "阅读  →": {
+    "zh-CN": "阅读  →",
+    "en": "Read  →"
+  },
+  "阅读位置": {
+    "zh-CN": "阅读位置",
+    "en": "Reading position"
+  },
+  "阅读菜单": {
+    "zh-CN": "阅读菜单",
+    "en": "Reading menu"
+  },
+  "附近分享": {
+    "zh-CN": "附近分享",
+    "en": "Nearby sharing"
+  },
+  "需在续行勾选允许快捷进入": {
+    "zh-CN": "需在续行勾选允许快捷进入",
+    "en": "Allow the shortcut in Continue"
+  },
+  "1/4 电脑继续": {
+    "zh-CN": "1/4 电脑继续",
+    "en": "1/4 Continue on computer"
+  },
+  "2/4 准备ChatGPT材料": {
+    "zh-CN": "2/4 准备ChatGPT材料",
+    "en": "2/4 Prepare for ChatGPT"
+  },
+  "3/4 汇总当前素材": {
+    "zh-CN": "3/4 汇总当前素材",
+    "en": "3/4 Gather current material"
+  },
+  "4/4 记一个新想法": {
+    "zh-CN": "4/4 记一个新想法",
+    "en": "4/4 Capture a new idea"
+  },
+  "语言 / Language": {
+    "zh-CN": "语言 / Language",
+    "en": "语言 / Language"
+  },
+  "中文": {
+    "zh-CN": "中文",
+    "en": "中文"
+  },
+  "English": {
+    "zh-CN": "English",
+    "en": "English"
+  },
+  "本次追加": {
+    "zh-CN": "本次追加",
+    "en": "New addition"
+  },
+  "前文已省略": {
+    "zh-CN": "前文已省略",
+    "en": "Earlier text omitted"
+  },
+  "我的提问": {
+    "zh-CN": "我的提问",
+    "en": "My question"
+  },
+  "AI回答": {
+    "zh-CN": "AI回答",
+    "en": "AI answer"
+  },
+  "我": {
+    "zh-CN": "我",
+    "en": "Me"
+  },
+  "想法 {count}": {
+    "zh-CN": "想法 {count}",
+    "en": "Idea {count}"
+  },
+  "前文": {
+    "zh-CN": "前文",
+    "en": "Earlier text"
+  },
+  "正在记录": {
+    "zh-CN": "正在记录",
+    "en": "Recording"
+  },
+  "未命名终端": {
+    "zh-CN": "未命名终端",
+    "en": "Unnamed device"
+  },
+  "在哪继续？": {
+    "zh-CN": "在哪继续？",
+    "en": "Continue where?"
+  },
+  "续行 · 在其他设备继续": {
+    "zh-CN": "续行 · 在其他设备继续",
+    "en": "Continue · Other devices"
+  },
+  "在网页或手机启用接续接收": {
+    "zh-CN": "在网页或手机启用接续接收",
+    "en": "Enable receiving on web or phone"
+  },
+  "Back 返回，不发送": {
+    "zh-CN": "Back 返回，不发送",
+    "en": "Back: return, do not send"
+  },
+  "前文保留在完整记录中": {
+    "zh-CN": "前文保留在完整记录中",
+    "en": "Earlier text is in the full note"
+  },
+  "只有来源链接，可在网页补充内容。": {
+    "zh-CN": "只有来源链接，可在网页补充内容。",
+    "en": "Source link only. Add text on the web."
+  },
+  "AI 草稿 · 未发表": {
+    "zh-CN": "AI 草稿 · 未发表",
+    "en": "AI draft · Unpublished"
+  },
+  "‹                  查看                  ›": {
+    "zh-CN": "‹                  查看                  ›",
+    "en": "‹                  View                  ›"
+  },
+  "‹                  返回                  ›": {
+    "zh-CN": "‹                  返回                  ›",
+    "en": "‹                  Back                  ›"
+  },
+  "AI 回答 · ": {
+    "zh-CN": "AI 回答 · ",
+    "en": "AI reply · "
+  },
+  "提问 · ": {
+    "zh-CN": "提问 · ",
+    "en": "Question · "
+  },
+  "录音 · ": {
+    "zh-CN": "录音 · ",
+    "en": "Audio · "
+  },
+  "记录 · ": {
+    "zh-CN": "记录 · ",
+    "en": "Note · "
+  },
+  "还没命名的想法": {
+    "zh-CN": "还没命名的想法",
+    "en": "Untitled idea"
+  },
+  " · 提要待核对": {
+    "zh-CN": " · 提要待核对",
+    "en": " · Check summary"
+  },
+  " · AI 讨论": {
+    "zh-CN": " · AI 讨论",
+    "en": " · AI discussion"
+  },
+  "笔记漫游": {
+    "zh-CN": "笔记漫游",
+    "en": "Note browsing"
+  },
+  "上次想到哪": {
+    "zh-CN": "上次想到哪",
+    "en": "Where you left off"
+  },
+  "文字尚未就绪": {
+    "zh-CN": "文字尚未就绪",
+    "en": "Text not ready"
+  },
+  "卡在哪里": {
+    "zh-CN": "卡在哪里",
+    "en": "What is blocking you"
+  },
+  "尚未明确": {
+    "zh-CN": "尚未明确",
+    "en": "Not specified"
+  },
+  "下一小步": {
+    "zh-CN": "下一小步",
+    "en": "Next step"
+  },
+  "尚未整理": {
+    "zh-CN": "尚未整理",
+    "en": "Not organized yet"
+  },
+  "下一张": {
+    "zh-CN": "下一张",
+    "en": "Next"
+  },
+  "这里还没有记录": {
+    "zh-CN": "这里还没有记录",
+    "en": "No notes yet"
+  },
+  "长按 Action，开始提问。": {
+    "zh-CN": "长按 Action，开始提问。",
+    "en": "Hold Action to ask a question."
+  },
+  "按下 REC，留住第一个想法。": {
+    "zh-CN": "按下 REC，留住第一个想法。",
+    "en": "Press REC to capture your first idea."
+  },
+  " · 待整理": {
+    "zh-CN": " · 待整理",
+    "en": " · To review"
+  },
+  "新灵感": {
+    "zh-CN": "新灵感",
+    "en": "New idea"
+  },
+  "联网可继续翻阅前文": {
+    "zh-CN": "联网可继续翻阅前文",
+    "en": "Connect to read earlier pages"
+  },
+  "Action · 待办": {
+    "zh-CN": "Action · 待办",
+    "en": "Action · To-do"
+  },
+  "Action · 计划": {
+    "zh-CN": "Action · 计划",
+    "en": "Action · Plan"
+  },
+  "Sparks · 想法漫游": {
+    "zh-CN": "Sparks · 想法漫游",
+    "en": "Sparks · Ideas to revisit"
+  },
+  "{count} 项待看": {
+    "zh-CN": "{count} 项待看",
+    "en": "{count} to review"
+  },
+  "电脑": {
+    "zh-CN": "电脑",
+    "en": "Computer"
+  },
+  "手机": {
+    "zh-CN": "手机",
+    "en": "Phone"
+  },
+  "网页": {
+    "zh-CN": "网页",
+    "en": "Web"
+  },
+  "在线": {
+    "zh-CN": "在线",
+    "en": "Online"
+  },
+  "稍后手动继续": {
+    "zh-CN": "稍后手动继续",
+    "en": "Continue manually later"
+  },
+  "已完成": {
+    "zh-CN": "已完成",
+    "en": "Completed"
+  },
+  "待办任务": {
+    "zh-CN": "待办任务",
+    "en": "To-do"
+  },
+  "语音笔记": {
+    "zh-CN": "语音笔记",
+    "en": "Voice note"
+  },
+  "文字记录": {
+    "zh-CN": "文字记录",
+    "en": "Text note"
+  },
+  "未命名记录": {
+    "zh-CN": "未命名记录",
+    "en": "Untitled note"
+  },
+  "暂无补充内容": {
+    "zh-CN": "暂无补充内容",
+    "en": "No further details"
+  },
+  "主页": {
+    "zh-CN": "主页",
+    "en": "Home"
+  },
+  "语音命名": {
+    "zh-CN": "语音命名",
+    "en": "Voice title"
+  },
+  "录音": {
+    "zh-CN": "录音",
+    "en": "Recording"
+  },
+  "选择一个分区": {
+    "zh-CN": "选择一个分区",
+    "en": "Choose a section"
+  },
+  "离线 · 已保存的内容": {
+    "zh-CN": "离线 · 已保存的内容",
+    "en": "Offline · Saved content"
+  },
+  "电脑已连接": {
+    "zh-CN": "电脑已连接",
+    "en": "Computer connected"
+  },
+  "{count} 条记录": {
+    "zh-CN": "{count} 条记录",
+    "en": "{count} notes"
+  },
+  "还没有记录": {
+    "zh-CN": "还没有记录",
+    "en": "No notes yet"
+  },
+  "留住一个想法": {
+    "zh-CN": "留住一个想法",
+    "en": "Capture an idea"
+  },
+  "按住 REC，说完松开。": {
+    "zh-CN": "按住 REC，说完松开。",
+    "en": "Hold REC to speak, release when done."
+  },
+  "离线浏览 · 连接后可打开": {
+    "zh-CN": "离线浏览 · 连接后可打开",
+    "en": "Offline browsing · Connect to open"
+  },
+  "侧键选择 · Action 进入": {
+    "zh-CN": "侧键选择 · Action 进入",
+    "en": "Sides: select · Action: enter"
+  },
+  "侧键选择 · Action 打开": {
+    "zh-CN": "侧键选择 · Action 打开",
+    "en": "Sides: select · Action: open"
+  },
+  "REC 记录灵感": {
+    "zh-CN": "REC 记录灵感",
+    "en": "REC: capture an idea"
+  },
+  "Back 返回 · Power 主页": {
+    "zh-CN": "Back 返回 · Power 主页",
+    "en": "Back: return · Power: home"
+  },
+  "时间未校准": {
+    "zh-CN": "时间未校准",
+    "en": "Time not set"
+  },
+  "接收 ": {
+    "zh-CN": "接收 ",
+    "en": "Received "
+  },
+  "正在转写…": {
+    "zh-CN": "正在转写…",
+    "en": "Transcribing…"
+  },
+  "等待识别服务就绪": {
+    "zh-CN": "等待识别服务就绪",
+    "en": "Waiting for transcription service"
+  },
+  "原音已接收 · 未配置语音识别，请在网页云端与 AI 设置中配置": {
+    "zh-CN": "原音已接收 · 未配置语音识别，请在网页云端与 AI 设置中配置",
+    "en": "Audio received. Set up transcription in web settings."
+  },
+  "语音服务额度不足，原音已保留": {
+    "zh-CN": "语音服务额度不足，原音已保留",
+    "en": "Transcription quota reached. Audio kept."
+  },
+  "语音服务密钥或权限有误，请在网页检查配置": {
+    "zh-CN": "语音服务密钥或权限有误，请在网页检查配置",
+    "en": "Transcription access failed. Check web settings."
+  },
+  "语音服务超时，原音已保留，可在网页重试": {
+    "zh-CN": "语音服务超时，原音已保留，可在网页重试",
+    "en": "Transcription timed out. Audio kept; retry on web."
+  },
+  "语音服务暂时不可用，原音已保留，可在网页重试": {
+    "zh-CN": "语音服务暂时不可用，原音已保留，可在网页重试",
+    "en": "Transcription unavailable. Audio kept; retry on web."
+  },
+  "转写未完成，原音已保留，请在网页查看并重试": {
+    "zh-CN": "转写未完成，原音已保留，请在网页查看并重试",
+    "en": "Transcription incomplete. Audio kept; retry on web."
+  },
+  "语音服务密钥或权限有误，请检查转写设置": {
+    "zh-CN": "语音服务密钥或权限有误，请检查转写设置",
+    "en": "Transcription access failed. Check settings."
+  },
+  "语音服务额度不足或限流，稍后可重试": {
+    "zh-CN": "语音服务额度不足或限流，稍后可重试",
+    "en": "Transcription quota or rate limit. Retry later."
+  },
+  "语音服务连接超时或网络异常，原音保留，可重试": {
+    "zh-CN": "语音服务连接超时或网络异常，原音保留，可重试",
+    "en": "Transcription connection failed. Audio kept; retry."
+  },
+  "语音接口或模型名称有误，请检查转写设置": {
+    "zh-CN": "语音接口或模型名称有误，请检查转写设置",
+    "en": "Check transcription service and model settings."
+  },
+  "语音服务未返回有效文字，请检查接口设置": {
+    "zh-CN": "语音服务未返回有效文字，请检查接口设置",
+    "en": "No valid transcription. Check service settings."
+  },
+  "语音服务暂时不可用，原音保留，可重试": {
+    "zh-CN": "语音服务暂时不可用，原音保留，可重试",
+    "en": "Transcription unavailable. Audio kept; retry."
+  },
+  "转写失败，可在电脑重试": {
+    "zh-CN": "转写失败，可在电脑重试",
+    "en": "Transcription failed. Retry on computer."
+  },
+  "未识别到文字，原音已保留": {
+    "zh-CN": "未识别到文字，原音已保留",
+    "en": "No speech recognized. Audio kept."
+  },
+  "已取消转写，原音已保留": {
+    "zh-CN": "已取消转写，原音已保留",
+    "en": "Transcription cancelled. Audio kept."
+  },
+  "已保存，等待转写…": {
+    "zh-CN": "已保存，等待转写…",
+    "en": "Saved. Awaiting transcription…"
+  },
+  "Action 打开 · 上下翻卡": {
+    "zh-CN": "Action 打开 · 上下翻卡",
+    "en": "Action: open · Sides: browse"
+  },
+  "接下来": {
+    "zh-CN": "接下来",
+    "en": "Up next"
+  },
+  "此刻，留一点空白。": {
+    "zh-CN": "此刻，留一点空白。",
+    "en": "Leave a little space."
+  },
+  "有了待办，会出现在这里。": {
+    "zh-CN": "有了待办，会出现在这里。",
+    "en": "Your tasks will appear here."
+  },
+  "让想法，有下一次继续。": {
+    "zh-CN": "让想法，有下一次继续。",
+    "en": "Keep a thought. Come back to it."
+  },
+  "今日日记": {
+    "zh-CN": "今日日记",
+    "en": "Daily journal"
+  },
+  "任务": {
+    "zh-CN": "任务",
+    "en": "Tasks"
+  },
+  "记录的 Spark": {
+    "zh-CN": "记录的 Spark",
+    "en": "Captured Sparks"
+  },
+  "打开的 Spark": {
+    "zh-CN": "打开的 Spark",
+    "en": "Opened Sparks"
+  },
+  "待思考的问题": {
+    "zh-CN": "待思考的问题",
+    "en": "Questions"
+  },
+  "暂无": {
+    "zh-CN": "暂无",
+    "en": "None yet"
+  },
+  "日记在连接后更新": {
+    "zh-CN": "日记在连接后更新",
+    "en": "Your journal syncs when connected"
+  },
+  "电脑听写": {
+    "zh-CN": "电脑听写",
+    "en": "Computer dictation"
+  },
+  "长按 Action 说话 · Back 退出": {
+    "zh-CN": "长按 Action 说话 · Back 退出",
+    "en": "Hold Action to speak · Back to exit"
+  },
+  "进入电脑听写？": {
+    "zh-CN": "进入电脑听写？",
+    "en": "Enter computer dictation?"
+  },
+  "Action 确认 · Back 取消": {
+    "zh-CN": "Action 确认 · Back 取消",
+    "en": "Action to confirm · Back to cancel"
+  },
+  "电脑接收已暂停": {
+    "zh-CN": "电脑接收已暂停",
+    "en": "Computer receiver paused"
+  },
+  "Back 退出后重新选择电脑听写": {
+    "zh-CN": "Back 退出后重新选择电脑听写",
+    "en": "Press Back and select dictation again"
+  },
+  "本条录音": {
+    "zh-CN": "本条录音",
+    "en": "This recording"
+  },
+  "按住 REC 追加": {
+    "zh-CN": "按住 REC 追加",
+    "en": "Hold REC to append"
+  },
+  "按住 Action 提问": {
+    "zh-CN": "按住 Action 提问",
+    "en": "Hold Action to ask"
+  },
+  "Action 返回正文": {
+    "zh-CN": "Action 返回正文",
+    "en": "Action returns to the text"
+  },
+  "Back 收起录音": {
+    "zh-CN": "Back 收起录音",
+    "en": "Back closes this recording"
+  },
+  "原音": {
+    "zh-CN": "原音",
+    "en": "Audio"
+  },
+  "本地首页": {
+    "zh-CN": "本地首页",
+    "en": "Local home"
+  },
+  "等待日记同步": {
+    "zh-CN": "等待日记同步",
+    "en": "Waiting for your journal"
+  },
+  "本机尚无日记缓存": {
+    "zh-CN": "本机尚无日记缓存",
+    "en": "No journal cached yet"
+  },
+  "按住 REC 新建笔记": {
+    "zh-CN": "按住 REC 新建笔记",
+    "en": "Hold REC for a new note"
+  },
+  "OC · MindShell": {
+    "zh-CN": "OC · MindShell",
+    "en": "OC · MindShell"
+  },
+  "长按 Action 讨论": {
+    "zh-CN": "长按 Action 讨论",
+    "en": "Hold Action to discuss"
+  },
+  "按住 REC 也可对话": {
+    "zh-CN": "按住 REC 也可对话",
+    "en": "Hold REC to chat too"
+  },
+  "先在续行关联 MindShell 账号": {
+    "zh-CN": "先在续行关联 MindShell 账号",
+    "en": "Link MindShell in Continue first"
+  },
+  "长按 Action 讨论，按住 REC 也可对话。": {
+    "zh-CN": "长按 Action 讨论，按住 REC 也可对话。",
+    "en": "Hold Action to discuss, or REC to chat."
+  },
+  "请选择": {
+    "zh-CN": "请选择",
+    "en": "Please choose"
+  },
+  "可多选": {
+    "zh-CN": "可多选",
+    "en": "Multiple choice"
+  },
+  "语音补充": {
+    "zh-CN": "语音补充",
+    "en": "Voice supplement"
+  },
+  "提交所选": {
+    "zh-CN": "提交所选",
+    "en": "Submit choices"
+  },
+  "D 语音补充": {
+    "zh-CN": "D 语音补充",
+    "en": "D Voice supplement"
+  },
+  "E 提交所选": {
+    "zh-CN": "E 提交所选",
+    "en": "E Submit choices"
+  },
+  "翻页键选择 · Action 勾选": {
+    "zh-CN": "翻页键选择 · Action 勾选",
+    "en": "Arrows: move · Action: check"
+  },
+  "翻页键选择 · Action 取消勾选": {
+    "zh-CN": "翻页键选择 · Action 取消勾选",
+    "en": "Arrows: move · Action: uncheck"
+  },
+  "翻页键选择 · Action 提交": {
+    "zh-CN": "翻页键选择 · Action 提交",
+    "en": "Arrows: move · Action: send"
+  },
+  "翻页键选择 · Action 确认": {
+    "zh-CN": "翻页键选择 · Action 确认",
+    "en": "Use arrows; Action confirms"
+  },
+  "按住 REC 或 Action 说话": {
+    "zh-CN": "按住 REC 或 Action 说话",
+    "en": "Hold REC or Action to speak"
+  },
+  "按住 Action 说话": {
+    "zh-CN": "按住 Action 说话",
+    "en": "Hold Action to speak"
+  },
+  "正在提交…": {
+    "zh-CN": "正在提交…",
+    "en": "Submitting..."
+  },
+  "提交失败 · Action 重试": {
+    "zh-CN": "提交失败 · Action 重试",
+    "en": "Failed; Action retries"
+  },
+  "正在生成回复": {
+    "zh-CN": "正在生成回复",
+    "en": "Generating reply"
+  },
+  "正在读取回复": {
+    "zh-CN": "正在读取回复",
+    "en": "Loading reply"
+  },
+  "回复未完成 · Back 返回": {
+    "zh-CN": "回复未完成 · Back 返回",
+    "en": "Reply incomplete; Back returns"
+  },
+  "Action 选择": {
+    "zh-CN": "Action 选择",
+    "en": "Action: choose"
+  },
+  "已提交，等待回复": {
+    "zh-CN": "已提交，等待回复",
+    "en": "Submitted; awaiting reply"
+  },
+  "任务与专注": {
+    "zh-CN": "任务与专注",
+    "en": "Task focus"
+  },
+  "开始 / 继续": {
+    "zh-CN": "开始 / 继续",
+    "en": "Start / resume"
+  },
+  "暂停计时": {
+    "zh-CN": "暂停计时",
+    "en": "Pause timer"
+  },
+  "完成任务": {
+    "zh-CN": "完成任务",
+    "en": "Complete task"
+  },
+  "任务已完成": {
+    "zh-CN": "任务已完成",
+    "en": "Task complete"
+  },
+  "返回正文": {
+    "zh-CN": "返回正文",
+    "en": "Back to content"
+  },
+  "累计投入 {minutes} 分钟": {
+    "zh-CN": "累计投入 {minutes} 分钟",
+    "en": "Total focus: {minutes} min"
+  },
+  "下一步": {
+    "zh-CN": "下一步",
+    "en": "Next step"
+  },
+  "暂无步骤，可在电脑补充": {
+    "zh-CN": "暂无步骤，可在电脑补充",
+    "en": "Add steps on your computer"
+  },
+  "Action 打开专注操作": {
+    "zh-CN": "Action 打开专注操作",
+    "en": "Action: focus controls"
+  },
+  "专注中": {
+    "zh-CN": "专注中",
+    "en": "Focusing"
+  },
+  "已暂停": {
+    "zh-CN": "已暂停",
+    "en": "Paused"
+  },
+  "未开始": {
+    "zh-CN": "未开始",
+    "en": "Not started"
+  },
+  "已投入 {minutes} 分钟": {
+    "zh-CN": "已投入 {minutes} 分钟",
+    "en": "Focused: {minutes} min"
+  },
+  "上次停在": {
+    "zh-CN": "上次停在",
+    "en": "Resume note"
+  },
+  "继续休息": {
+    "zh-CN": "继续休息",
+    "en": "Resume break"
+  },
+  "暂停休息": {
+    "zh-CN": "暂停休息",
+    "en": "Pause break"
+  },
+  "休息中": {
+    "zh-CN": "休息中",
+    "en": "On a break"
+  },
+  "休息已暂停": {
+    "zh-CN": "休息已暂停",
+    "en": "Break paused"
+  },
+  "专注完成": {
+    "zh-CN": "专注完成",
+    "en": "Focus complete"
+  },
+  "休息结束": {
+    "zh-CN": "休息结束",
+    "en": "Break complete"
+  },
+  "读取未完成，Action 重试": {
+    "zh-CN": "读取未完成，Action 重试",
+    "en": "Loading failed · Action to retry"
+  },
+  "内容尚未就绪，请返回重试": {
+    "zh-CN": "内容尚未就绪，请返回重试",
+    "en": "Content not ready. Go back and retry."
+  },
+  "当前内容": {
+    "zh-CN": "当前内容",
+    "en": "Current card"
+  },
+  "打开当前内容": {
+    "zh-CN": "打开当前内容",
+    "en": "Open current content"
+  },
+  "查看详情，不开始计时": {
+    "zh-CN": "查看详情，不开始计时",
+    "en": "Read details without starting a timer"
+  },
+  "配网、接收与原音保存": {
+    "zh-CN": "配网、接收与原音保存",
+    "en": "Wi-Fi, receiver and audio storage"
+  },
+  "用手机连接 Wi-Fi": {
+    "zh-CN": "用手机连接 Wi-Fi",
+    "en": "Connect Wi-Fi with your phone"
+  },
+  "扫码后在设备上确认": {
+    "zh-CN": "扫码后在设备上确认",
+    "en": "Scan, then confirm on this device"
+  },
+  "切换至已绑定的云工作区": {
+    "zh-CN": "切换至已绑定的云工作区",
+    "en": "Use the paired cloud workspace"
+  },
+  "切换至已绑定的电脑": {
+    "zh-CN": "切换至已绑定的电脑",
+    "en": "Use the paired computer"
+  },
+  "切换接收端会重启设备": {
+    "zh-CN": "切换接收端会重启设备",
+    "en": "Changing the receiver restarts the device"
+  },
+  "暂停期间仍可录音": {
+    "zh-CN": "暂停期间仍可录音",
+    "en": "Recording remains available while paused"
+  },
+  "再次确认即可恢复上传": {
+    "zh-CN": "再次确认即可恢复上传",
+    "en": "Confirm again to resume uploads"
+  },
+  "选择原音的保存方式": {
+    "zh-CN": "选择原音的保存方式",
+    "en": "Choose where original audio is kept"
+  },
+  "返回刚才的页面": {
+    "zh-CN": "返回刚才的页面",
+    "en": "Return to the previous screen"
+  },
+  "正在准备手机连接": {
+    "zh-CN": "正在准备手机连接",
+    "en": "Preparing phone connection"
+  },
+  "正在更新设置": {
+    "zh-CN": "正在更新设置",
+    "en": "Updating settings"
+  },
+  "Back 返回": {
+    "zh-CN": "Back 返回",
+    "en": "Back: return"
+  },
+  "Back 返回首页": {
+    "zh-CN": "Back 返回首页",
+    "en": "Back: return home"
+  },
+  "用相机或扫一扫打开": {
+    "zh-CN": "用相机或扫一扫打开",
+    "en": "Scan with your camera or scanner"
+  },
+  "请选择 Chrome 浏览器": {
+    "zh-CN": "请选择 Chrome 浏览器",
+    "en": "Open the link in Chrome"
+  },
+  "配网指南": {
+    "zh-CN": "配网指南",
+    "en": "Setup guide"
+  },
+  "等待设备按键确认": {
+    "zh-CN": "等待设备按键确认",
+    "en": "Confirm on this device"
+  },
+  "正在试连网络": {
+    "zh-CN": "正在试连网络",
+    "en": "Testing Wi-Fi connection"
+  },
+  "正在保存网络": {
+    "zh-CN": "正在保存网络",
+    "en": "Saving network"
+  },
+  "网络已保存": {
+    "zh-CN": "网络已保存",
+    "en": "Network saved"
+  },
+  "连接未完成": {
+    "zh-CN": "连接未完成",
+    "en": "Connection not completed"
+  },
+  "即将重启": {
+    "zh-CN": "即将重启",
+    "en": "Restarting soon"
+  },
+  "请在手机上重试": {
+    "zh-CN": "请在手机上重试",
+    "en": "Retry on your phone"
+  },
+  "Action 试连并保存": {
+    "zh-CN": "Action 试连并保存",
+    "en": "Action: test and save"
+  },
+  "本次配网码 5 分钟有效": {
+    "zh-CN": "本次配网码 5 分钟有效",
+    "en": "Setup code is valid for 5 minutes"
+  },
+  "蓝牙设备": {
+    "zh-CN": "蓝牙设备",
+    "en": "Bluetooth device"
+  },
+  "所选 Wi-Fi": {
+    "zh-CN": "所选 Wi-Fi",
+    "en": "Selected Wi-Fi"
+  },
+  "试连成功后才会保存": {
+    "zh-CN": "试连成功后才会保存",
+    "en": "Saved only after a successful test"
+  },
+  "请保持热点开启": {
+    "zh-CN": "请保持热点开启",
+    "en": "Keep the hotspot enabled"
+  },
+  "正在核对保存结果": {
+    "zh-CN": "正在核对保存结果",
+    "en": "Verifying saved settings"
+  },
+  "请稍候，设备将重启": {
+    "zh-CN": "请稍候，设备将重启",
+    "en": "Please wait for the device to restart"
+  },
+  "保存结果待确认": {
+    "zh-CN": "保存结果待确认",
+    "en": "Save result needs verification"
+  },
+  "请重启设备核对网络": {
+    "zh-CN": "请重启设备核对网络",
+    "en": "Restart to verify the network"
+  },
+  "在手机上核对完整网络名": {
+    "zh-CN": "在手机上核对完整网络名",
+    "en": "Check the full network name on your phone"
+  },
+  "正在获取网络地址": {
+    "zh-CN": "正在获取网络地址",
+    "en": "Obtaining a network address"
+  },
+  "尚未试连，也未保存": {
+    "zh-CN": "尚未试连，也未保存",
+    "en": "Not tested or saved yet"
+  },
+  "等待重启后回连": {
+    "zh-CN": "等待重启后回连",
+    "en": "Waiting to reconnect after restart"
+  },
+  "已获取网络地址": {
+    "zh-CN": "已获取网络地址",
+    "en": "Network address obtained"
+  },
+  "快捷菜单": {
+    "zh-CN": "快捷菜单",
+    "en": "Quick menu"
+  },
+  "配网二维码": {
+    "zh-CN": "配网二维码",
+    "en": "Setup QR code"
+  },
+  "阅读已保存的书籍": {
+    "zh-CN": "阅读已保存的书籍",
+    "en": "Read saved books"
+  },
+  "电脑听写未就绪": {
+    "zh-CN": "电脑听写未就绪",
+    "en": "Computer dictation not ready"
+  },
+  "请先在电脑启用接收": {
+    "zh-CN": "请先在电脑启用接收",
+    "en": "Enable reception on your computer first"
+  },
+  "网络未确认 · Action 核对": {
+    "zh-CN": "网络未确认 · Action 核对",
+    "en": "Network uncertain · Action to check"
+  },
+  "屏上笔记已变化，请返回重试": {
+    "zh-CN": "屏上笔记已变化，请返回重试",
+    "en": "Source changed · Back to retry"
+  },
+  "接收未授权，请在网页检查": {
+    "zh-CN": "接收未授权，请在网页检查",
+    "en": "Reception not authorized · Check web"
+  },
+  "长按 Back 开始新对话": {
+    "zh-CN": "长按 Back 开始新对话",
+    "en": "Hold Back: New conversation"
+  },
+  "Action 开始新对话": {
+    "zh-CN": "Action 开始新对话",
+    "en": "Action: New conversation"
+  },
+  "旧问题与历史保留": {
+    "zh-CN": "旧问题与历史保留",
+    "en": "Keep previous questions and history"
+  },
+  "按住 Action 继续本轮": {
+    "zh-CN": "按住 Action 继续本轮",
+    "en": "Hold Action: Continue this chat"
+  },
+  "Back 返回正文": {
+    "zh-CN": "Back 返回正文",
+    "en": "Back: Return to conversation"
+  },
+  "新的 OC 对话": {
+    "zh-CN": "新的 OC 对话",
+    "en": "New OC conversation"
+  },
+  "按住 Action 或 REC 说话": {
+    "zh-CN": "按住 Action 或 REC 说话",
+    "en": "Hold Action or REC to speak"
+  },
+  "旧对话和待答问题已保留": {
+    "zh-CN": "旧对话和待答问题已保留",
+    "en": "Previous chat and questions are kept"
+  },
+  "Back 返回 · 尚未发送": {
+    "zh-CN": "Back 返回 · 尚未发送",
+    "en": "Back: Cancel. Nothing sent yet"
+  },
+  "原会话待确认 · 长按 Back 新对话": {
+    "zh-CN": "原会话待确认 · 长按 Back 新对话",
+    "en": "Pending chat. Hold Back for new chat"
+  },
+  "原会话待确认 · 长按 Action 新对话": {
+    "zh-CN": "原会话待确认 · 长按 Action 新对话",
+    "en": "Pending chat. Hold Action for new chat"
+  },
+  "问题已更新 · 请回原会话查看": {
+    "zh-CN": "问题已更新 · 请回原会话查看",
+    "en": "Question changed. Reopen the chat"
+  },
+  "原会话处理中 · 长按 Back 新对话": {
+    "zh-CN": "原会话处理中 · 长按 Back 新对话",
+    "en": "Chat is busy. Hold Back for new chat"
+  },
+  "原会话处理中 · 长按 Action 新对话": {
+    "zh-CN": "原会话处理中 · 长按 Action 新对话",
+    "en": "Chat busy. Hold Action for new chat"
+  },
+  "按住 REC 说话": {
+    "zh-CN": "按住 REC 说话",
+    "en": "Hold REC to speak"
+  },
+  "按住 REC 继续本轮": {
+    "zh-CN": "按住 REC 继续本轮",
+    "en": "Hold REC to continue this chat"
+  },
+  "终端列表过期，请返回重试": {
+    "zh-CN": "终端列表过期，请返回重试",
+    "en": "Receiver list expired · Back to retry"
+  },
+  "上一段正在保存": {
+    "zh-CN": "上一段正在保存",
+    "en": "Saving the previous take"
+  },
+  "继续按住 REC，灯亮后开始说": {
+    "zh-CN": "继续按住 REC，灯亮后开始说",
+    "en": "Hold REC. Speak when the light is on."
+  },
+  "这次还没开始录音": {
+    "zh-CN": "这次还没开始录音",
+    "en": "Recording did not start"
+  },
+  "请重新按住 REC": {
+    "zh-CN": "请重新按住 REC",
+    "en": "Hold REC again"
+  },
+  "固件更新": {
+    "zh-CN": "固件更新",
+    "en": "Firmware update"
+  },
+  "检查并安装新版本": {
+    "zh-CN": "检查并安装新版本",
+    "en": "Check and install a new version"
+  },
+  "正在检查更新": {
+    "zh-CN": "正在检查更新",
+    "en": "Checking for updates"
+  },
+  "正在下载并写入备用槽": {
+    "zh-CN": "正在下载并写入备用槽",
+    "en": "Downloading to the spare slot"
+  },
+  "正在校验固件": {
+    "zh-CN": "正在校验固件",
+    "en": "Verifying firmware"
+  },
+  "正在检查新固件": {
+    "zh-CN": "正在检查新固件",
+    "en": "Checking the new firmware"
+  },
+  "已恢复上一版本": {
+    "zh-CN": "已恢复上一版本",
+    "en": "Previous version restored"
+  },
+  "网络中断，当前版本可用": {
+    "zh-CN": "网络中断，当前版本可用",
+    "en": "Connection lost. Current version ready."
+  },
+  "更新未完成，当前版本可用": {
+    "zh-CN": "更新未完成，当前版本可用",
+    "en": "Update incomplete. Current version ready."
+  },
+  "已是当前版本": {
+    "zh-CN": "已是当前版本",
+    "en": "Already up to date"
+  },
+  "连接电源或充至 50%": {
+    "zh-CN": "连接电源或充至 50%",
+    "en": "Connect power or charge to 50%"
+  },
+  "首次启用需通过 USB": {
+    "zh-CN": "首次启用需通过 USB",
+    "en": "Use USB to enable OTA"
+  },
+  "请保持供电": {
+    "zh-CN": "请保持供电",
+    "en": "Keep the device powered"
+  },
+  "Back 取消": {
+    "zh-CN": "Back 取消",
+    "en": "Back to cancel"
+  },
+  "Action 重试 · Back 返回": {
+    "zh-CN": "Action 重试 · Back 返回",
+    "en": "Action to retry · Back to exit"
+  },
+  "暂无可用更新": {
+    "zh-CN": "暂无可用更新",
+    "en": "No update is available"
+  },
+  "中断后请在电脑查看恢复指引": {
+    "zh-CN": "中断后请在电脑查看恢复指引",
+    "en": "If interrupted, check recovery on the PC"
+  },
+  "硬件诊断": {
+    "zh-CN": "硬件诊断",
+    "en": "Hardware diagnostics"
+  },
+  "查看传感器、存储及测试输出": {
+    "zh-CN": "查看传感器、存储及测试输出",
+    "en": "Sensors, storage and output tests"
+  },
+  "刷新 IMU 读数": {
+    "zh-CN": "刷新 IMU 读数",
+    "en": "Refresh IMU readings"
+  },
+  "RGB 灯光": {
+    "zh-CN": "RGB 灯光",
+    "en": "RGB light"
+  },
+  "切换颜色": {
+    "zh-CN": "切换颜色",
+    "en": "Cycle color"
+  },
+  "调整亮度": {
+    "zh-CN": "调整亮度",
+    "en": "Adjust brightness"
+  },
+  "短振动测试": {
+    "zh-CN": "短振动测试",
+    "en": "Test vibration"
+  },
+  "测试局部刷新": {
+    "zh-CN": "测试局部刷新",
+    "en": "Test partial refresh"
+  },
+  "测试全局刷新": {
+    "zh-CN": "测试全局刷新",
+    "en": "Test full refresh"
+  },
+  "内置存储": {
+    "zh-CN": "内置存储",
+    "en": "Internal storage"
+  },
+  "已点亮": {
+    "zh-CN": "已点亮",
+    "en": "On"
+  },
+  "已关闭": {
+    "zh-CN": "已关闭",
+    "en": "Off"
+  },
+  "未检测": {
+    "zh-CN": "未检测",
+    "en": "Unchecked"
+  },
+  "未插卡": {
+    "zh-CN": "未插卡",
+    "en": "No card"
+  },
+  "存储不可用": {
+    "zh-CN": "存储不可用",
+    "en": "Storage unavailable"
+  },
+  "需 FAT32": {
+    "zh-CN": "需 FAT32",
+    "en": "FAT32 required"
+  },
+  "正在采样": {
+    "zh-CN": "正在采样",
+    "en": "Sampling"
+  },
+  "芯片坐标": {
+    "zh-CN": "芯片坐标",
+    "en": "Sensor axes"
+  },
+  "未找到传感器": {
+    "zh-CN": "未找到传感器",
+    "en": "Sensor missing"
+  },
+  "采样暂停": {
+    "zh-CN": "采样暂停",
+    "en": "Sampling paused"
+  },
+  "采样暂不可用": {
+    "zh-CN": "采样暂不可用",
+    "en": "No recent sample"
+  },
+  "测试进行中": {
+    "zh-CN": "测试进行中",
+    "en": "Test running"
+  },
+  "驱动已完成": {
+    "zh-CN": "驱动已完成",
+    "en": "Driver completed"
+  },
+  "设备忙，请稍后再试": {
+    "zh-CN": "设备忙，请稍后再试",
+    "en": "Device busy. Try again shortly"
+  },
+  "测试暂不可用": {
+    "zh-CN": "测试暂不可用",
+    "en": "Test unavailable"
+  },
+  "测试未完成": {
+    "zh-CN": "测试未完成",
+    "en": "Test failed"
+  },
+  "请先执行全局刷新": {
+    "zh-CN": "请先执行全局刷新",
+    "en": "Run a full refresh first"
+  },
+  "左右选择 · Action 操作 · Back 返回": {
+    "zh-CN": "左右选择 · Action 操作 · Back 返回",
+    "en": "Left/Right · Action · Back"
+  },
+  "倾角": {
+    "zh-CN": "倾角",
+    "en": "Tilt"
+  },
+  "可用空间未知": {
+    "zh-CN": "可用空间未知",
+    "en": "Free space unknown"
+  },
+  "账号与绑定": {
+    "zh-CN": "账号与绑定",
+    "en": "Account and binding"
+  },
+  "未绑定云账号": {
+    "zh-CN": "未绑定云账号",
+    "en": "Cloud unlinked"
+  },
+  "云绑定待确认": {
+    "zh-CN": "云绑定待确认",
+    "en": "Awaiting auth"
+  },
+  "云账号已绑定": {
+    "zh-CN": "云账号已绑定",
+    "en": "Cloud linked"
+  },
+  "云绑定需重新授权": {
+    "zh-CN": "云绑定需重新授权",
+    "en": "Reauthorize"
+  },
+  "云绑定未启用": {
+    "zh-CN": "云绑定未启用",
+    "en": "Cloud inactive"
+  },
+  "扫码核对设备账号": {
+    "zh-CN": "扫码核对设备账号",
+    "en": "Scan to verify the device account"
+  },
+  "换绑请先用原账号解除绑定": {
+    "zh-CN": "换绑请先用原账号解除绑定",
+    "en": "Unlink in the original account first"
+  },
+  "再用新账号在电脑通过 USB 添加": {
+    "zh-CN": "再用新账号在电脑通过 USB 添加",
+    "en": "Link via USB on a PC with the new account"
+  },
+  "请从电脑打开设备管理": {
+    "zh-CN": "请从电脑打开设备管理",
+    "en": "Open device management on a PC"
+  },
+  "已同步 · 正文需联网": {
+    "zh-CN": "已同步 · 正文需联网",
+    "en": "Synced · connect to view text"
+  },
+  "原音已同步 · 联网获取文字": {
+    "zh-CN": "原音已同步 · 联网获取文字",
+    "en": "Audio synced · connect for text"
+  },
+  "转写排队中": {
+    "zh-CN": "转写排队中",
+    "en": "Transcription queued"
+  },
+  "已转写 · 联网获取正文": {
+    "zh-CN": "已转写 · 联网获取正文",
+    "en": "Transcribed · connect to read"
+  },
+  "未识别到语音 · 原音在接收端": {
+    "zh-CN": "未识别到语音 · 原音在接收端",
+    "en": "No speech detected · audio synced"
+  },
+  "转写未完成 · 原音在接收端": {
+    "zh-CN": "转写未完成 · 原音在接收端",
+    "en": "Transcription incomplete · audio synced"
+  },
+  "等待转写服务 · 原音在接收端": {
+    "zh-CN": "等待转写服务 · 原音在接收端",
+    "en": "Waiting for speech service · audio synced"
+  },
+  "原音已送达 · 正文不可用": {
+    "zh-CN": "原音已送达 · 正文不可用",
+    "en": "Audio received · text unavailable"
+  },
+  "已启用 · 暂停上传": {
+    "zh-CN": "已启用 · 暂停上传",
+    "en": "Enabled · Pause upload"
+  },
+  "已暂停 · 恢复上传": {
+    "zh-CN": "已暂停 · 恢复上传",
+    "en": "Paused · Resume upload"
+  },
+  "仅存本机 · 上传关闭": {
+    "zh-CN": "仅存本机 · 上传关闭",
+    "en": "Local only · Upload off"
+  },
+  "设置异常 · 上传不可用": {
+    "zh-CN": "设置异常 · 上传不可用",
+    "en": "Settings error · Upload unavailable"
+  },
+  "先更改原音保存方式": {
+    "zh-CN": "先更改原音保存方式",
+    "en": "Change original audio storage first"
+  },
+  "关机": {
+    "zh-CN": "关机",
+    "en": "Power off"
+  },
+  "开机中": {
+    "zh-CN": "开机中",
+    "en": "Starting"
+  },
+  "顶部电源": {
+    "zh-CN": "顶部电源",
+    "en": "Top power"
+  },
+  "单击返回": {
+    "zh-CN": "单击返回",
+    "en": "Tap · Back"
+  },
+  "单击进入/返回": {
+    "zh-CN": "单击进入/返回",
+    "en": "Tap: go/back"
+  },
+  "双击首页": {
+    "zh-CN": "双击首页",
+    "en": "2 taps · Home"
+  },
+  "首页进设置": {
+    "zh-CN": "首页进设置",
+    "en": "Home setup"
+  },
+  "双翻页键同按可代替 Action": {
+    "zh-CN": "双翻页键同按可代替 Action",
+    "en": "Press both page keys for Action"
+  },
+  "默认按住录音": {
+    "zh-CN": "默认按住录音",
+    "en": "Hold to record"
+  },
+  "松开保存": {
+    "zh-CN": "松开保存",
+    "en": "Release saves"
+  },
+  "短按翻页": {
+    "zh-CN": "短按翻页",
+    "en": "Tap to turn"
+  },
+  "长按切栏目": {
+    "zh-CN": "长按切栏目",
+    "en": "Hold for tabs"
+  },
+  "按电源键开机": {
+    "zh-CN": "按电源键开机",
+    "en": "Press Power to turn on"
+  },
+  "关机 · 按电源键开机": {
+    "zh-CN": "关机 · 按电源键开机",
+    "en": "Power off · Press Power to turn on"
+  },
+  "快速入门": {
+    "zh-CN": "快速入门",
+    "en": "Quick start"
+  },
+  "电源": {
+    "zh-CN": "电源",
+    "en": "Power"
+  },
+  "翻页键": {
+    "zh-CN": "翻页键",
+    "en": "Page keys"
+  },
+  "单击首页 · 双击返回": {
+    "zh-CN": "单击首页 · 双击返回",
+    "en": "Tap Home · Double tap Back"
+  },
+  "长按关机": {
+    "zh-CN": "长按关机",
+    "en": "Hold · Off"
+  },
+  "首页设置 · 页面操作": {
+    "zh-CN": "首页设置 · 页面操作",
+    "en": "Settings on Home · Page actions"
+  },
+  "双翻页键同按可代替": {
+    "zh-CN": "双翻页键同按可代替",
+    "en": "Press both page keys instead"
+  },
+  "默认按住录音 · 松开保存": {
+    "zh-CN": "默认按住录音 · 松开保存",
+    "en": "Default: hold, speak, release"
+  },
+  "短按选择或翻页 · 长按切栏目": {
+    "zh-CN": "短按选择或翻页 · 长按切栏目",
+    "en": "Tap to select or turn · Hold for tabs"
+  },
+  "获取续行": {
+    "zh-CN": "获取续行",
+    "en": "Get Continue"
+  },
+  "手机联网后扫码": {
+    "zh-CN": "手机联网后扫码",
+    "en": "Phone online · Scan"
+  },
+  "开机后 Action → 手机配网": {
+    "zh-CN": "开机后 Action → 手机配网",
+    "en": "On: Action → Wi-Fi setup"
+  },
+  "批注转写 · Action 确认 · Back 返回": {
+    "zh-CN": "批注转写 · Action 确认 · Back 返回",
+    "en": "Transcript · Action confirms · Back returns"
+  },
+  "Action 打开设置": {
+    "zh-CN": "Action 打开设置",
+    "en": "Action: Settings"
+  },
+  "进入内容": {
+    "zh-CN": "进入内容",
+    "en": "Browse"
+  },
+  "打开设置": {
+    "zh-CN": "打开设置",
+    "en": "Settings"
+  },
+  "单击任一翻页键": {
+    "zh-CN": "单击任一翻页键",
+    "en": "Tap either page key"
+  },
+  "双翻页键同按 / Action": {
+    "zh-CN": "双翻页键同按 / Action",
+    "en": "Both page keys / Action"
+  },
+  "本机记录": {
+    "zh-CN": "本机记录",
+    "en": "On this device"
+  },
+  "选择手机配网": {
+    "zh-CN": "选择手机配网",
+    "en": "Choose Wi-Fi setup"
+  },
+  "扫码看连接指南": {
+    "zh-CN": "扫码看连接指南",
+    "en": "Scan for the guide"
+  },
+  "配网时请扫新码": {
+    "zh-CN": "配网时请扫新码",
+    "en": "Scan the new setup code"
+  },
+  "按 REC 开始，再按 REC 停止": {
+    "zh-CN": "按 REC 开始，再按 REC 停止",
+    "en": "Press REC to start and stop"
+  },
+  "录音暂不可用": {
+    "zh-CN": "录音暂不可用",
+    "en": "Recording unavailable"
+  },
+  "已缓存记录": {
+    "zh-CN": "已缓存记录",
+    "en": "Saved for offline use"
+  },
+  "原音已保存": {
+    "zh-CN": "原音已保存",
+    "en": "Audio saved"
+  },
+  "左右选择 · Action 操作 · 电源单击返回": {
+    "zh-CN": "左右选择 · Action 操作 · 电源单击返回",
+    "en": "Sides Select · Action Use · Power Back"
+  },
+  "等待校时": {
+    "zh-CN": "等待校时",
+    "en": "Waiting for time"
+  },
+  "上翻页键": {
+    "zh-CN": "上翻页键",
+    "en": "Upper page"
+  },
+  "下翻页键": {
+    "zh-CN": "下翻页键",
+    "en": "Lower page"
+  },
+  "USB-C 供电/数据": {
+    "zh-CN": "USB-C 供电/数据",
+    "en": "USB-C power/data"
+  },
+  "TF 卡 · 书架与存储": {
+    "zh-CN": "TF 卡 · 书架与存储",
+    "en": "TF card · books and storage"
+  },
+  "原音已送达 · 正在转写": {
+    "zh-CN": "原音已送达 · 正在转写",
+    "en": "Audio received · Transcribing"
+  },
+  "这段未识别到语音": {
+    "zh-CN": "这段未识别到语音",
+    "en": "No speech recognized"
+  },
+  "转写失败 · 原音已保留": {
+    "zh-CN": "转写失败 · 原音已保留",
+    "en": "Transcription failed · Audio retained"
+  },
+  "批注预览 · Back 返回": {
+    "zh-CN": "批注预览 · Back 返回",
+    "en": "Transcript preview · Back to book"
+  },
+  "批注实时转写": {
+    "zh-CN": "批注实时转写",
+    "en": "Live annotation transcript"
+  },
+  "返回 · 回到原页": {
+    "zh-CN": "返回 · 回到原页",
+    "en": "Back · Return to the page"
+  },
+  "原音已保存 · 等待转写": {
+    "zh-CN": "原音已保存 · 等待转写",
+    "en": "Audio saved · Waiting for transcript"
+  },
+  "Action 完成 · 长按 REC 继续批注": {
+    "zh-CN": "Action 完成 · 长按 REC 继续批注",
+    "en": "Action Done · Hold REC to continue"
+  },
+  "Action 完成 · 长按侧键展开 · 长按 REC 追加": {
+    "zh-CN": "Action 完成 · 长按侧键展开 · 长按 REC 追加",
+    "en": "Action Done · Hold side to expand · Hold REC to add"
+  },
+  "长按 REC 继续批注 · 返回原页": {
+    "zh-CN": "长按 REC 继续批注 · 返回原页",
+    "en": "Hold REC to continue · Back to page"
+  },
+  "批注已保存": {
+    "zh-CN": "批注已保存",
+    "en": "Annotation saved"
+  },
+  "批注未存入 · 请检查存储": {
+    "zh-CN": "批注未存入 · 请检查存储",
+    "en": "Annotation unsaved · Check storage"
+  },
+  "已见文字 · 原音待同步": {
+    "zh-CN": "已见文字 · 原音待同步",
+    "en": "Text seen · Audio pending"
+  },
+  "Action 发送到其他设备": {
+    "zh-CN": "Action 发送到其他设备",
+    "en": "Action · Send to a device"
+  },
+  "原音同步后可发送": {
+    "zh-CN": "原音同步后可发送",
+    "en": "Send after audio syncs"
+  },
+  "已存设备 · 请联网同步": {
+    "zh-CN": "已存设备 · 请联网同步",
+    "en": "Saved · Connect to sync"
+  }
+}

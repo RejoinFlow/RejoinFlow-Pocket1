@@ -1,0 +1,6 @@
+#pragma once
+#include "esp_transport.h"
+esp_transport_handle_t esp_transport_ssl_init(void);
+void esp_transport_ssl_crt_bundle_attach(esp_transport_handle_t,esp_err_t (*)(void *));
+typedef enum {ESP_TRANSPORT_SESSION_TICKET_INIT,ESP_TRANSPORT_SESSION_TICKET_SAVE,ESP_TRANSPORT_SESSION_TICKET_USE,ESP_TRANSPORT_SESSION_TICKET_FREE} esp_transport_session_ticket_operation_t;
+esp_err_t esp_transport_ssl_session_ticket_operation(esp_transport_handle_t,esp_transport_session_ticket_operation_t);

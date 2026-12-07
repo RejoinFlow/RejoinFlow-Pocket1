@@ -1,0 +1,3764 @@
+{
+  "id": "continue-2026-10-18",
+  "profileVersion": 1,
+  "gpio": {
+    "KEY_LEFT_N": 1,
+    "KEY_RIGHT_N": 5,
+    "KEY_ACTION_N": 16,
+    "KEY_BACK_N": 15,
+    "KEY_RECORD_N": 2,
+    "EPD_CS_N": 38,
+    "EPD_DC": 39,
+    "EPD_RES": 40,
+    "EPD_BUSY": 41,
+    "MIC_CLK": 18,
+    "MIC_DATA": 8,
+    "RGB_DATA": 6,
+    "RGB_BOOST_EN": 7,
+    "REC_LED_N": 42,
+    "DOCK_DET_N": 4,
+    "IMU_INT2": 14,
+    "TF_CS_N": 17,
+    "FLASH_CS_N": 10,
+    "SPI_MOSI": 11,
+    "SPI_SCLK": 12,
+    "SPI_MISO": 13,
+    "I2C_SDA": 47,
+    "I2C_SCL": 48,
+    "USB_DM": 19,
+    "USB_DP": 20,
+    "UART_TX": 43,
+    "UART_RX": 44,
+    "RTC_INT_ESP": 9,
+    "PWR_IRQ_N": 21
+  },
+  "mcu": {
+    "reference": "U2",
+    "family": "ESP32-S3",
+    "module": "ESP32-S3-WROOM-1",
+    "moduleSuffix": null,
+    "flashBytes": null,
+    "psramBytes": null,
+    "verified": false
+  },
+  "buttons": {
+    "left": {
+      "reference": "SW3",
+      "net": "KEY_LEFT_N",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "pullupOhms": 10000
+    },
+    "right": {
+      "reference": "SW2",
+      "net": "KEY_RIGHT_N",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "pullupOhms": 10000
+    },
+    "action": {
+      "reference": "SW5",
+      "net": "KEY_ACTION_N",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "pullupOhms": 10000
+    },
+    "back": {
+      "reference": "SW6",
+      "net": "KEY_BACK_N",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "pullupOhms": 10000
+    },
+    "record": {
+      "reference": "SW4",
+      "net": "KEY_RECORD_N",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "pullupOhms": 47000
+    },
+    "power": {
+      "reference": "SW1",
+      "net": "PWRON",
+      "kind": "pmic",
+      "gpio": null,
+      "pmicPin": 30
+    }
+  },
+  "i2c": {
+    "frequencyHz": 100000,
+    "pullupOhms": 4700,
+    "devices": [
+      {
+        "reference": "U10",
+        "name": "AXP2101",
+        "address": 52
+      },
+      {
+        "reference": "U4",
+        "name": "PCF85063ATL/1,118",
+        "address": 81
+      },
+      {
+        "reference": "U11",
+        "name": "DRV2605LDGSR",
+        "address": 90
+      },
+      {
+        "reference": "U5",
+        "name": "QMI8658A",
+        "address": 107,
+        "addressSelect": "SA0 grounded"
+      }
+    ]
+  },
+  "power": {
+    "controller": "AXP2101",
+    "mainChannel": "DCDC1",
+    "mainRail": "VCC_3V3",
+    "microphoneChannel": "ALDO1",
+    "microphoneRail": "MIC_3V3",
+    "epdEnableChannel": "ALDO2",
+    "epdEnableNet": "EPD_PWR_CTL",
+    "epdSwitch": "U9 TPS22918TDBVRQ1",
+    "rgbEnableGpio": 7,
+    "rgbSupply": "U17 TPS61099DRVR",
+    "rgbRail": "RGB_5V",
+    "rgbNominalVolts": 5.016,
+    "aldo3Usage": "decoupling-only-no-rgb-enable",
+    "inputMux": "U6 TPS2116DRLR",
+    "railsMeasured": false,
+    "measurementPoints": {
+      "VCC_3V3": "TP10",
+      "VRTC_AON": "TP1",
+      "VSYS": "TP7",
+      "AXP_VMID": "TP3",
+      "VBUS_5V": "TP5",
+      "MIC_3V3": "TP8",
+      "EPD_PWR_CTL": "TP6",
+      "EPD_3V3": "TP22",
+      "FLASH_3V3": "TP15",
+      "RGB_5V": "TP16",
+      "GND": "TP17"
+    }
+  },
+  "sharedSpi": {
+    "mosiGpio": 11,
+    "sclkGpio": 12,
+    "misoGpio": 13,
+    "chipSelects": {
+      "externalNor": 10,
+      "tf": 17,
+      "epd": 38
+    },
+    "policy": "assert-one-chip-select-at-a-time; keep flash and tf chip-select high while probing epd; do not drive unpowered epd"
+  },
+  "externalFlash": {
+    "reference": "U3",
+    "part": "GD25Q128ESIGR",
+    "capacityBytes": 16777216,
+    "supply": "FLASH_3V3",
+    "probe": "read-only-jedec-id",
+    "writeEraseAllowedByDefault": false,
+    "verified": false
+  },
+  "epd": {
+    "connector": "FPC1",
+    "connectorPart": "HYCW3D-05FPC24-200B",
+    "panelModel": null,
+    "controller": null,
+    "resolution": null,
+    "busyActiveLevel": null,
+    "refreshEnabled": false,
+    "powerActivationRequiresPhysicalReview": true,
+    "schematicPins": {
+      "1": "VCOM",
+      "2": "PREVGL",
+      "3": "VSL",
+      "4": "PREVGH",
+      "5": "VSH",
+      "6": "NC",
+      "7": "VDD",
+      "8": "GND",
+      "9": "EPD_3V3",
+      "10": "EPD_3V3",
+      "11": "SPI2_MOSI",
+      "12": "SPI2_SCLK",
+      "13": "EPD_CS_N",
+      "14": "D/C",
+      "15": "RES",
+      "16": "BUSY",
+      "17": "GND",
+      "18": "NC",
+      "19": "NC",
+      "20": "VDHR",
+      "21": "NC",
+      "22": "RESE",
+      "23": "GDR",
+      "24": "NC",
+      "25": "GND",
+      "26": "GND"
+    },
+    "boostInductor": "L2 22uH",
+    "senseResistor": "R57 1.1Ω",
+    "gatePulldown": "R45 10kΩ",
+    "highVoltageCapacitorRatingsKnown": false,
+    "previousGdey027CertificationApplicable": false,
+    "panelManufacturerReported": "SID",
+    "diagonalInchesReported": 3.68,
+    "candidatePanelModel": "SE0368NQW52-MNG-A0",
+    "candidateController": "UC8279",
+    "candidateResolution": [
+      528,
+      792
+    ],
+    "candidateBusyActiveLevel": 0,
+    "candidateProfileId": "se0368nqw52-portrait-mono-v1",
+    "candidateSource": "hardware/SE0368-ADAPTER.md; original supplier specification previously reviewed there",
+    "numberingConvention": "panel-pin-n-to-connector-pin-25-minus-n",
+    "schematicMappingReview": "matches-documented-SE0368-functional-pinout-under-reversed-numbering",
+    "physicalContactOrientationVerified": false,
+    "continuityVerified": false,
+    "candidateBoostValuesMatch": true,
+    "reverseNumberingCrosscheck": [
+      {
+        "panelPin": 1,
+        "connectorPin": 24,
+        "signal": "NC"
+      },
+      {
+        "panelPin": 2,
+        "connectorPin": 23,
+        "signal": "GDR"
+      },
+      {
+        "panelPin": 3,
+        "connectorPin": 22,
+        "signal": "RESE"
+      },
+      {
+        "panelPin": 4,
+        "connectorPin": 21,
+        "signal": "NC"
+      },
+      {
+        "panelPin": 5,
+        "connectorPin": 20,
+        "signal": "VDHR"
+      },
+      {
+        "panelPin": 8,
+        "connectorPin": 17,
+        "signal": "BS-to-GND"
+      },
+      {
+        "panelPin": 9,
+        "connectorPin": 16,
+        "signal": "BUSYN"
+      },
+      {
+        "panelPin": 10,
+        "connectorPin": 15,
+        "signal": "RSTN"
+      },
+      {
+        "panelPin": 11,
+        "connectorPin": 14,
+        "signal": "D/C"
+      },
+      {
+        "panelPin": 12,
+        "connectorPin": 13,
+        "signal": "CSB"
+      },
+      {
+        "panelPin": 13,
+        "connectorPin": 12,
+        "signal": "SCL"
+      },
+      {
+        "panelPin": 14,
+        "connectorPin": 11,
+        "signal": "SDA"
+      },
+      {
+        "panelPin": 15,
+        "connectorPin": 10,
+        "signal": "VDDIO"
+      },
+      {
+        "panelPin": 16,
+        "connectorPin": 9,
+        "signal": "VDD"
+      },
+      {
+        "panelPin": 17,
+        "connectorPin": 8,
+        "signal": "VSS"
+      },
+      {
+        "panelPin": 18,
+        "connectorPin": 7,
+        "signal": "VDDD"
+      },
+      {
+        "panelPin": 19,
+        "connectorPin": 6,
+        "signal": "VPP-left-open"
+      },
+      {
+        "panelPin": 20,
+        "connectorPin": 5,
+        "signal": "VSH"
+      },
+      {
+        "panelPin": 21,
+        "connectorPin": 4,
+        "signal": "PREVGH"
+      },
+      {
+        "panelPin": 22,
+        "connectorPin": 3,
+        "signal": "VSL"
+      },
+      {
+        "panelPin": 23,
+        "connectorPin": 2,
+        "signal": "PREVGL"
+      },
+      {
+        "panelPin": 24,
+        "connectorPin": 1,
+        "signal": "VCOM"
+      }
+    ]
+  },
+  "microphones": {
+    "part": "MSM261DDB019",
+    "interface": "PDM",
+    "supply": "MIC_3V3",
+    "clockGpio": 18,
+    "dataGpio": 8,
+    "devices": [
+      {
+        "reference": "U14",
+        "lrSelect": "low",
+        "lrNet": "GND"
+      },
+      {
+        "reference": "U15",
+        "lrSelect": "high",
+        "lrNet": "filtered-MIC_3V3"
+      }
+    ],
+    "sharedData": true,
+    "verification": "capture-both-pdm-edge-slots-and-listen-to-test-audio",
+    "verified": false
+  },
+  "rgb": {
+    "part": "SK6805SIDE-G-003",
+    "references": [
+      "U18",
+      "U19",
+      "U20",
+      "U21"
+    ],
+    "count": 4,
+    "dataGpio": 6,
+    "boostEnableGpio": 7,
+    "supply": "RGB_5V",
+    "levelShifter": "U12 SN74AHCT1G125DBVR",
+    "levelShifterOutputEnable": "tied-low",
+    "colorOrderVerified": false,
+    "physicalVerificationRequired": true,
+    "safeSequence": "data-low, enable-boost, bounded-low-brightness-test, latch-all-zero, data-low, disable-boost",
+    "footprintPartDiscrepancy": "Netlist footprint says SK6805SIDE-G-001; PDF component label says SK6805SIDE-G-003; verify assembled part."
+  },
+  "recordIndicator": {
+    "reference": "LED1",
+    "part": "LTST-S270KFKT",
+    "gpio": 42,
+    "activeLevel": 0,
+    "physicalVerificationRequired": true
+  },
+  "haptic": {
+    "reference": "U11",
+    "part": "DRV2605LDGSR",
+    "supply": "VSYS",
+    "enable": "tied-to-VSYS",
+    "triggerPinConnected": true,
+    "actuatorReference": "电机1",
+    "actuatorSchematicValue": "470mΩ",
+    "actuatorFootprint": "R0805",
+    "actuatorModel": "1040 Z-axis LRA (seller designation; manufacturer MPN unconfirmed)",
+    "actuatorType": "LRA",
+    "ratedVoltage": 2.5,
+    "driveEnabled": false,
+    "readOnlyProbeEnabled": true,
+    "requires": [
+      "confirm-no-abnormal-heat",
+      "use-bounded-old-LRA-profile-and-verify-safe-stop",
+      "operator-confirm-vibration"
+    ],
+    "ratedVoltageUnit": "Vrms",
+    "resonantFrequencyHz": 175,
+    "coilResistanceOhms": 10,
+    "actuatorParameterSource": "user reports same actuator as old board; old board supplier record",
+    "physicalActuatorVerified": false,
+    "triggerGroundingReported": false,
+    "triggerPinNet": "GND",
+    "triggerGroundingDesignVerified": true,
+    "triggerGroundingPhysicallyVerified": false
+  },
+  "rtc": {
+    "reference": "U4",
+    "part": "PCF85063ATL/1,118",
+    "crystal": "X1 32.768kHz",
+    "externalLoadCaps": [
+      "C5 22pF",
+      "C6 22pF"
+    ],
+    "clockOutputSelect": {
+      "fitExactlyOne": [
+        "R12",
+        "R15"
+      ],
+      "bothOhms": 0,
+      "R12": "CLKOE to GND",
+      "R15": "CLKOE to VRTC_AON",
+      "bothFittedEffect": "direct-short-VRTC_AON-to-GND",
+      "operatorReportsExactlyOneFitted": true,
+      "independentlyVerified": false
+    },
+    "interruptGpio": 9,
+    "wakeCoupling": "U8 BAT54C also couples RTC_INT_N to PWRON through R37",
+    "verified": false
+  },
+  "components": [
+    {
+      "reference": "C19",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VBAT"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "GND",
+        "1": "VBAT"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C24",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N429",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N429",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C26",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VRTC_AON"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VRTC_AON",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C33",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "EPD_PWR_CTL",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "EPD_PWR_CTL",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C34",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSYS"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "GND",
+        "1": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C38",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "MIC_3V3"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "MIC_3V3",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C42",
+      "value": "2.2uF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N361",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N361",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C31",
+      "value": "4.7uF",
+      "footprint": "C0603",
+      "nets": [
+        "EPD_3V3",
+        "GND"
+      ],
+      "group": "epd",
+      "netlistValue": "4.7uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EPD_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C1",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "mcu",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "VCC_3V3",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C7",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VRTC_AON"
+      ],
+      "group": "rtc",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "VRTC_AON",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C8",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "FLASH_3V3",
+        "GND"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "FLASH_3V3",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C10",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "imu",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "VCC_3V3",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C11",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "imu",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VCC_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C36",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C43",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N791",
+        "GND"
+      ],
+      "group": "microphones",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N791",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C44",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N755",
+        "GND"
+      ],
+      "group": "microphones",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N755",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C45",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C47",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C48",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C49",
+      "value": "100nF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "100nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C3",
+      "value": "10nF",
+      "footprint": "C0603",
+      "nets": [
+        "DOCK_DET_N",
+        "GND"
+      ],
+      "group": "dock",
+      "netlistValue": "10nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "DOCK_DET_N",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C13",
+      "value": "10uF",
+      "footprint": "C0603",
+      "nets": [
+        "AXP_VMID",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "10uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "AXP_VMID",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C14",
+      "value": "10uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VBUS_5V"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "10uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VBUS_5V",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C32",
+      "value": "10uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "10uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C35",
+      "value": "10uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "10uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RGB_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C46",
+      "value": "10uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSYS"
+      ],
+      "group": "rgb",
+      "netlistValue": "10uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C21",
+      "value": "1nF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N352",
+        "GND"
+      ],
+      "group": "epd",
+      "netlistValue": "1nF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N352",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C4",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "EN_RST",
+        "GND"
+      ],
+      "group": "mcu",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "EN_RST",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C9",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "FLASH_3V3",
+        "GND"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "FLASH_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C15",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "TYPEC_VBUS_RAW"
+      ],
+      "group": "usb_power",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "TYPEC_VBUS_RAW",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C16",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VBUS_5V"
+      ],
+      "group": "usb_power",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "VBUS_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C17",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "POGO_5V_RAW"
+      ],
+      "group": "usb_power",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "POGO_5V_RAW",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C18",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSYS"
+      ],
+      "group": "haptic",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C20",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N65",
+        "$1N66"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N65",
+        "1": "$1N66"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C22",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "PREVGH"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "GND",
+        "1": "PREVGH"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C23",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N101",
+        "GND"
+      ],
+      "group": "haptic",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N101",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C25",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VDD"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VDD"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C27",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSL"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VSL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C28",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSH"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VSH"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C29",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VDHR"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VDHR"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C30",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VCC_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C37",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VSYS"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C39",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "PREVGL"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "PREVGL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C40",
+      "value": "1uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCOM"
+      ],
+      "group": "epd",
+      "netlistValue": "1uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "VCOM"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C5",
+      "value": "22pF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N527",
+        "GND"
+      ],
+      "group": "rtc",
+      "netlistValue": "22pF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N527",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C6",
+      "value": "22pF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N526",
+        "GND"
+      ],
+      "group": "rtc",
+      "netlistValue": "22pF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N526",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C2",
+      "value": "22uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "mcu",
+      "netlistValue": "22uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "VCC_3V3",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C12",
+      "value": "22uF",
+      "footprint": "C0603",
+      "nets": [
+        "$1N476",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "22uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N476",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "C41",
+      "value": "22uF",
+      "footprint": "C0603",
+      "nets": [
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "22uF",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VCC_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "H1",
+      "value": "WAFER-PH2.0-2PWB",
+      "footprint": "CONN-SMD_2P-P2.00_XUNPU_WAFER-PH2.0-2PWB",
+      "nets": [
+        "GND",
+        "VBAT"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "GND",
+        "3": "GND",
+        "4": "GND",
+        "2": "VBAT"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U1",
+      "value": "WAFER-GH1.25-5PWB",
+      "footprint": "CONN-SMD_5P-P1.25_XUNPU_WAFER-GH1.25-5PWB",
+      "nets": [
+        "EN_RST",
+        "ESP_BOOT0",
+        "ESP_UART_RXD0",
+        "ESP_UART_TXD0",
+        "GND"
+      ],
+      "group": "mcu",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "5": "EN_RST",
+        "2": "ESP_BOOT0",
+        "3": "ESP_UART_RXD0",
+        "4": "ESP_UART_TXD0",
+        "1": "GND",
+        "6": "GND",
+        "7": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "H2",
+      "value": "LAIL-PZ2.54-6P-L",
+      "footprint": "CONN-TH_LAIL-PZ2.54-6P-L",
+      "nets": [
+        "ESP_UART_RXD0",
+        "ESP_UART_TXD0",
+        "GND",
+        "POGO_5V_RAW",
+        "USB_DM",
+        "USB_DP"
+      ],
+      "group": "dock",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "ESP_UART_RXD0",
+        "2": "ESP_UART_TXD0",
+        "3": "POGO_5V_RAW",
+        "5": "USB_DM",
+        "4": "USB_DP",
+        "6": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "H3",
+      "value": "LAIL-PZ2.54-8P-W",
+      "footprint": "CONN-TH_LAIL-PZ2.54-8P-W",
+      "nets": [
+        "$1N804",
+        "$1N806",
+        "FLASH_3V3",
+        "GND",
+        "SPI2_MISO",
+        "SPI2_MOSI",
+        "SPI2_SCLK",
+        "TF_CS_N"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N804",
+        "8": "$1N806",
+        "4": "FLASH_3V3",
+        "7": "SPI2_MISO",
+        "3": "SPI2_MOSI",
+        "5": "SPI2_SCLK",
+        "2": "TF_CS_N",
+        "6": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U4",
+      "value": "PCF85063ATL/1,118",
+      "footprint": "DFN-10_L2.6-W2.6-P0.50-BL-EP",
+      "nets": [
+        "$1N526",
+        "$1N527",
+        "GND",
+        "I2C_SCL",
+        "I2C_SDA",
+        "RTC_CLK_OE",
+        "RTC_INT_N",
+        "TP_RTC_CLK",
+        "VRTC_AON"
+      ],
+      "group": "rtc",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N526",
+        "2": "$1N527",
+        "7": "I2C_SCL",
+        "6": "I2C_SDA",
+        "3": "RTC_CLK_OE",
+        "4": "RTC_INT_N",
+        "9": "TP_RTC_CLK",
+        "10": "VRTC_AON",
+        "5": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "D4",
+      "value": "LTVS16H5.0ET5G",
+      "footprint": "DFN1610-2L_L1.6-W1.0-P1.10-RD",
+      "nets": [
+        "GND",
+        "TYPEC_VBUS_RAW"
+      ],
+      "group": "usb_power",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "TYPEC_VBUS_RAW",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "X1",
+      "value": "32.768kHz",
+      "footprint": "FC-135R_L3.2-W1.5",
+      "nets": [
+        "$1N526",
+        "$1N527"
+      ],
+      "group": "rtc",
+      "netlistValue": "32.768kHz",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N526",
+        "1": "$1N527"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "FPC1",
+      "value": "HYCW3D-05FPC24-200B",
+      "footprint": "FPC-SMD_24P-P0.50_HYCW3D-05FPC24-200B",
+      "nets": [
+        "BUSY",
+        "D/C",
+        "EPD_3V3",
+        "EPD_CS_N",
+        "GDR",
+        "GND",
+        "PREVGH",
+        "PREVGL",
+        "RES",
+        "RESE",
+        "SPI2_MOSI",
+        "SPI2_SCLK",
+        "VCOM",
+        "VDD",
+        "VDHR",
+        "VSH",
+        "VSL"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "14": "D/C",
+        "9": "EPD_3V3",
+        "10": "EPD_3V3",
+        "13": "EPD_CS_N",
+        "11": "SPI2_MOSI",
+        "12": "SPI2_SCLK",
+        "16": "BUSY",
+        "23": "GDR",
+        "8": "GND",
+        "17": "GND",
+        "25": "GND",
+        "26": "GND",
+        "4": "PREVGH",
+        "2": "PREVGL",
+        "15": "RES",
+        "22": "RESE",
+        "1": "VCOM",
+        "7": "VDD",
+        "20": "VDHR",
+        "5": "VSH",
+        "3": "VSL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "L2",
+      "value": "22uH",
+      "footprint": "IND-SMD_L3.0-W3.0_FNR30XXS",
+      "nets": [
+        "$1N65",
+        "EPD_3V3"
+      ],
+      "group": "epd",
+      "netlistValue": "22uH",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N65",
+        "1": "EPD_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "L1",
+      "value": "2.2uH",
+      "footprint": "IND-SMD_L4.0-W4.0",
+      "nets": [
+        "$1N426",
+        "$1N476"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "2.2uH",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N426",
+        "2": "$1N476"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "L4",
+      "value": "2.2uH",
+      "footprint": "IND-SMD_PNR3015-6R8M",
+      "nets": [
+        "$1N634",
+        "VSYS"
+      ],
+      "group": "rgb",
+      "netlistValue": "2.2uH",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N634",
+        "1": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW1",
+      "value": "TS-1087B-B3D2",
+      "footprint": "KEY-SMD_4P-L7.8-W2.8-P4.20-EH",
+      "nets": [
+        "GND",
+        "PWRON"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "1": "PWRON"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW2",
+      "value": "SKSCLBE010",
+      "footprint": "KEY-SMD_4P-SKSCLXX010",
+      "nets": [
+        "GND",
+        "KEY_RIGHT_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "3": "KEY_RIGHT_N",
+        "1": "GND",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW3",
+      "value": "SKSCLBE010",
+      "footprint": "KEY-SMD_4P-SKSCLXX010",
+      "nets": [
+        "GND",
+        "KEY_LEFT_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "KEY_LEFT_N",
+        "3": "GND",
+        "4": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW4",
+      "value": "SKSCLDE010",
+      "footprint": "KEY-SMD_4P-SKSCLXX010",
+      "nets": [
+        "GND",
+        "KEY_RECORD_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "KEY_RECORD_N",
+        "3": "GND",
+        "4": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "L3",
+      "value": "1uH",
+      "footprint": "L2520",
+      "nets": [
+        "$1N244",
+        "VCC_3V3"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "1uH",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N244",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U18",
+      "value": "SK6805SIDE-G-003",
+      "footprint": "LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001",
+      "nets": [
+        "$1N598",
+        "GND",
+        "RGB_5V",
+        "RGB_DIN"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N598",
+        "3": "RGB_5V",
+        "4": "RGB_DIN",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U19",
+      "value": "SK6805SIDE-G-003",
+      "footprint": "LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001",
+      "nets": [
+        "$1N589",
+        "$1N598",
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N589",
+        "4": "$1N598",
+        "3": "RGB_5V",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U20",
+      "value": "SK6805SIDE-G-003",
+      "footprint": "LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001",
+      "nets": [
+        "$1N587",
+        "$1N589",
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N587",
+        "4": "$1N589",
+        "3": "RGB_5V",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U21",
+      "value": "SK6805SIDE-G-003",
+      "footprint": "LED-SMD_4P-L3.5-W1.6_SK6805SIDE-G-001",
+      "nets": [
+        "$1N587",
+        "GND",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "4": "$1N587",
+        "3": "RGB_5V",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "LED1",
+      "value": "LTST-S270KFKT",
+      "footprint": "LED-SMD_L1.7-W0.6-RD",
+      "nets": [
+        "$1N668",
+        "REC_LED_N"
+      ],
+      "group": "record_led",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N668",
+        "1": "REC_LED_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "LED2",
+      "value": "XL-2012SURC",
+      "footprint": "LED0805-RD_RED",
+      "nets": [
+        "$1N403",
+        "VBUS_5V"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N403",
+        "2": "VBUS_5V"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U5",
+      "value": "QMI8658A",
+      "footprint": "LGA-14_L3.0-W2.5-P0.50-TL",
+      "nets": [
+        "GND",
+        "I2C_SCL",
+        "I2C_SDA",
+        "IMU_INT2",
+        "VCC_3V3"
+      ],
+      "group": "imu",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "13": "I2C_SCL",
+        "14": "I2C_SDA",
+        "9": "IMU_INT2",
+        "2": "VCC_3V3",
+        "3": "VCC_3V3",
+        "5": "VCC_3V3",
+        "8": "VCC_3V3",
+        "12": "VCC_3V3",
+        "1": "GND",
+        "6": "GND",
+        "7": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U10",
+      "value": "AXP2101",
+      "footprint": "QFN-40_L5.0-W5.0-P0.40-TL-EP3.4",
+      "nets": [
+        "$1N244",
+        "$1N361",
+        "$1N426",
+        "$1N429",
+        "$1N431",
+        "$1N475",
+        "AXP_IRQ_N",
+        "AXP_VMID",
+        "CHGLED",
+        "EPD_PWR_CTL",
+        "GND",
+        "I2C_SCL",
+        "I2C_SDA",
+        "MIC_3V3",
+        "PWRON",
+        "PWR_OK",
+        "VBAT",
+        "VBUS_5V",
+        "VCC_3V3",
+        "VRTC_AON",
+        "VSYS"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "22": "$1N244",
+        "16": "$1N361",
+        "35": "$1N426",
+        "2": "$1N429",
+        "31": "$1N431",
+        "32": "$1N475",
+        "38": "AXP_IRQ_N",
+        "36": "AXP_VMID",
+        "19": "EPD_PWR_CTL",
+        "40": "I2C_SCL",
+        "39": "I2C_SDA",
+        "18": "MIC_3V3",
+        "29": "PWR_OK",
+        "37": "VBUS_5V",
+        "21": "VCC_3V3",
+        "28": "VRTC_AON",
+        "1": "CHGLED",
+        "3": "GND",
+        "41": "GND",
+        "30": "PWRON",
+        "33": "VBAT",
+        "6": "VSYS",
+        "7": "VSYS",
+        "13": "VSYS",
+        "17": "VSYS",
+        "23": "VSYS",
+        "24": "VSYS",
+        "34": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R36",
+      "value": "KNTC0603/10KF3950",
+      "footprint": "R0603",
+      "nets": [
+        "$1N431",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N431",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R11",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "FLASH_3V3",
+        "VCC_3V3"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "FLASH_3V3",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R12",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "GND",
+        "RTC_CLK_OE"
+      ],
+      "group": "rtc",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RTC_CLK_OE",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R15",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "RTC_CLK_OE",
+        "VRTC_AON"
+      ],
+      "group": "rtc",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RTC_CLK_OE",
+        "1": "VRTC_AON"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R33",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N475",
+        "$1N476"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N475",
+        "2": "$1N476"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R35",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N350",
+        "EPD_3V3"
+      ],
+      "group": "epd",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N350",
+        "1": "EPD_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R38",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N626",
+        "TYPEC_VBUS_RAW"
+      ],
+      "group": "usb_power",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N626",
+        "2": "TYPEC_VBUS_RAW"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R40",
+      "value": "0Ω",
+      "footprint": "R0603",
+      "nets": [
+        "EN_RST",
+        "PWR_OK"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EN_RST",
+        "2": "PWR_OK"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R57",
+      "value": "1.1Ω",
+      "footprint": "R0603",
+      "nets": [
+        "GND",
+        "RESE"
+      ],
+      "group": "epd",
+      "netlistValue": "1.1Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND",
+        "2": "RESE"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R3",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N667",
+        "GND"
+      ],
+      "group": "dock",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N667",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R18",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "RTC_INT_N",
+        "VRTC_AON"
+      ],
+      "group": "rtc",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RTC_INT_N",
+        "1": "VRTC_AON"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R39",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N626",
+        "GND"
+      ],
+      "group": "usb_power",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N626",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R44",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "EPD_PWR_CTL",
+        "GND"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EPD_PWR_CTL",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R47",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "GND",
+        "RGB_DATA"
+      ],
+      "group": "rgb",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "RGB_DATA",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R52",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "GND",
+        "RGB_BOOST_EN"
+      ],
+      "group": "rgb",
+      "netlistValue": "100kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "RGB_BOOST_EN",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R1",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO1",
+        "KEY_LEFT_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "KEY_LEFT_N",
+        "1": "IO1"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R8",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO5",
+        "KEY_RIGHT_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "KEY_RIGHT_N",
+        "1": "IO5"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R14",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO15",
+        "KEY_BACK_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "KEY_BACK_N",
+        "1": "IO15"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R17",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO16",
+        "KEY_ACTION_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "KEY_ACTION_N",
+        "1": "IO16"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R50",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N791",
+        "MIC_3V3"
+      ],
+      "group": "microphones",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N791",
+        "2": "MIC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R51",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N755",
+        "MIC_3V3"
+      ],
+      "group": "microphones",
+      "netlistValue": "100Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N755",
+        "2": "MIC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R4",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "EN_RST",
+        "VCC_3V3"
+      ],
+      "group": "mcu",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "EN_RST",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R9",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "KEY_RIGHT_N",
+        "VCC_3V3"
+      ],
+      "group": "buttons",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "KEY_RIGHT_N",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R13",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "KEY_LEFT_N",
+        "VCC_3V3"
+      ],
+      "group": "buttons",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "KEY_LEFT_N",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R16",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "ESP_BOOT0",
+        "VCC_3V3"
+      ],
+      "group": "mcu",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "ESP_BOOT0",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R23",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N732",
+        "FLASH_3V3"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N732",
+        "1": "FLASH_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R24",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N726",
+        "FLASH_3V3"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N726",
+        "2": "FLASH_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R25",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "FLASH_3V3",
+        "FLASH_CS_N"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "FLASH_3V3",
+        "1": "FLASH_CS_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R45",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "GDR",
+        "GND"
+      ],
+      "group": "epd",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "GDR",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R53",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "KEY_ACTION_N",
+        "VCC_3V3"
+      ],
+      "group": "buttons",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "KEY_ACTION_N",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R54",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "KEY_BACK_N",
+        "VCC_3V3"
+      ],
+      "group": "buttons",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "KEY_BACK_N",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R58",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N804",
+        "FLASH_3V3"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N804",
+        "2": "FLASH_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R59",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N806",
+        "FLASH_3V3"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N806",
+        "2": "FLASH_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R60",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "FLASH_3V3",
+        "TF_CS_N"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "10kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "FLASH_3V3",
+        "1": "TF_CS_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R6",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N667",
+        "POGO_5V_RAW"
+      ],
+      "group": "dock",
+      "netlistValue": "1kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N667",
+        "2": "POGO_5V_RAW"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R41",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N403",
+        "CHGLED"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "1kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N403",
+        "2": "CHGLED"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R56",
+      "value": "1MΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N632",
+        "RGB_5V"
+      ],
+      "group": "rgb",
+      "netlistValue": "1MΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N632",
+        "1": "RGB_5V"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R31",
+      "value": "2.2kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N668",
+        "VCC_3V3"
+      ],
+      "group": "record_led",
+      "netlistValue": "2.2kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N668",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R19",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N722",
+        "SPI2_MISO"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N722",
+        "1": "SPI2_MISO"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R20",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "FLASH_CS_N",
+        "IO10"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "FLASH_CS_N",
+        "2": "IO10"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R21",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO19",
+        "USB_DM"
+      ],
+      "group": "mcu",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "USB_DM",
+        "2": "IO19"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R26",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO11",
+        "SPI2_MOSI"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "SPI2_MOSI",
+        "2": "IO11"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R27",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO20",
+        "USB_DP"
+      ],
+      "group": "mcu",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "USB_DP",
+        "2": "IO20"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R29",
+      "value": "22Ω",
+      "footprint": "R0603",
+      "nets": [
+        "IO12",
+        "SPI2_SCLK"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "22Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "SPI2_SCLK",
+        "2": "IO12"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R55",
+      "value": "249kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N632",
+        "GND"
+      ],
+      "group": "rgb",
+      "netlistValue": "249kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N632",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R22",
+      "value": "4.7kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "I2C_SCL",
+        "VCC_3V3"
+      ],
+      "group": "i2c_irq",
+      "netlistValue": "4.7kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "I2C_SCL",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R28",
+      "value": "4.7kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "I2C_SDA",
+        "VCC_3V3"
+      ],
+      "group": "i2c_irq",
+      "netlistValue": "4.7kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "I2C_SDA",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R30",
+      "value": "4.7kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "AXP_IRQ_N",
+        "VCC_3V3"
+      ],
+      "group": "i2c_irq",
+      "netlistValue": "4.7kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "AXP_IRQ_N",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R5",
+      "value": "470Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N232",
+        "ESP_UART_TXD0"
+      ],
+      "group": "mcu",
+      "netlistValue": "470Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N232",
+        "2": "ESP_UART_TXD0"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R7",
+      "value": "470Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N233",
+        "ESP_UART_RXD0"
+      ],
+      "group": "mcu",
+      "netlistValue": "470Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N233",
+        "2": "ESP_UART_RXD0"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R43",
+      "value": "470Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N640",
+        "RGB_DIN"
+      ],
+      "group": "rgb",
+      "netlistValue": "470Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N640",
+        "2": "RGB_DIN"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R2",
+      "value": "47kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "DOCK_DET_N",
+        "VCC_3V3"
+      ],
+      "group": "dock",
+      "netlistValue": "47kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "DOCK_DET_N",
+        "2": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R10",
+      "value": "47kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "REC_LED_N",
+        "VCC_3V3"
+      ],
+      "group": "record_led",
+      "netlistValue": "47kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "REC_LED_N",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R32",
+      "value": "47kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "KEY_RECORD_N",
+        "VCC_3V3"
+      ],
+      "group": "buttons",
+      "netlistValue": "47kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "KEY_RECORD_N",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R42",
+      "value": "47kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "RTC_INT_ESP",
+        "VCC_3V3"
+      ],
+      "group": "rtc",
+      "netlistValue": "47kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "RTC_INT_ESP",
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R48",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N226",
+        "GND"
+      ],
+      "group": "usb_power",
+      "netlistValue": "5.1kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N226",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R49",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "nets": [
+        "$1N225",
+        "GND"
+      ],
+      "group": "usb_power",
+      "netlistValue": "5.1kΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N225",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R37",
+      "value": "510Ω",
+      "footprint": "R0603",
+      "nets": [
+        "$1N420",
+        "PWRON"
+      ],
+      "group": "rtc",
+      "netlistValue": "510Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "$1N420",
+        "1": "PWRON"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "R34",
+      "value": "0Ω",
+      "footprint": "R0805",
+      "nets": [
+        "AXP_VMID",
+        "VSYS"
+      ],
+      "group": "pmic_power",
+      "netlistValue": "0Ω",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "AXP_VMID",
+        "1": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "电机1",
+      "value": "470mΩ",
+      "footprint": "R0805",
+      "nets": [
+        "M_OUT+",
+        "M_OUT-"
+      ],
+      "group": "haptic",
+      "netlistValue": "470mΩ",
+      "valueSource": "netlist",
+      "pinNets": {
+        "2": "M_OUT-",
+        "1": "M_OUT+"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U14",
+      "value": "MSM261DDB019",
+      "footprint": "RHLGA-5L_L3.5-W2.7-P0.82-MSM261DDB019",
+      "nets": [
+        "$1N791",
+        "GND",
+        "MIC_CLK",
+        "MIC_DATA"
+      ],
+      "group": "microphones",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "5": "$1N791",
+        "4": "MIC_CLK",
+        "1": "MIC_DATA",
+        "2": "GND",
+        "3": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U15",
+      "value": "MSM261DDB019",
+      "footprint": "RHLGA-5L_L3.5-W2.7-P0.82-MSM261DDB019",
+      "nets": [
+        "$1N755",
+        "GND",
+        "MIC_CLK",
+        "MIC_DATA"
+      ],
+      "group": "microphones",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N755",
+        "5": "$1N755",
+        "4": "MIC_CLK",
+        "1": "MIC_DATA",
+        "3": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "D1",
+      "value": "MBR0530T1G",
+      "footprint": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "nets": [
+        "$1N66",
+        "GND"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N66",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "D2",
+      "value": "MBR0530T1G",
+      "footprint": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "nets": [
+        "$1N65",
+        "PREVGH"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N65",
+        "1": "PREVGH"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "D3",
+      "value": "MBR0530T1G",
+      "footprint": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "nets": [
+        "$1N66",
+        "PREVGL"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N66",
+        "2": "PREVGL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U13",
+      "value": "PESD5V0F1BL",
+      "footprint": "SOD-882_L1.0-W0.6-BI",
+      "nets": [
+        "$1N791",
+        "GND"
+      ],
+      "group": "microphones",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N791",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U16",
+      "value": "PESD5V0F1BL",
+      "footprint": "SOD-882_L1.0-W0.6-BI",
+      "nets": [
+        "$1N755",
+        "GND"
+      ],
+      "group": "microphones",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N755",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U3",
+      "value": "GD25Q128ESIGR",
+      "footprint": "SOP-8_L5.3-W5.3-P1.27-LS8.0-BL",
+      "nets": [
+        "$1N722",
+        "$1N726",
+        "$1N732",
+        "FLASH_3V3",
+        "FLASH_CS_N",
+        "GND",
+        "SPI2_MOSI",
+        "SPI2_SCLK"
+      ],
+      "group": "flash_tf",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N722",
+        "3": "$1N726",
+        "7": "$1N732",
+        "8": "FLASH_3V3",
+        "1": "FLASH_CS_N",
+        "5": "SPI2_MOSI",
+        "6": "SPI2_SCLK",
+        "4": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "Q1",
+      "value": "2N7002,215",
+      "footprint": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "nets": [
+        "$1N667",
+        "DOCK_DET_N",
+        "GND"
+      ],
+      "group": "dock",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N667",
+        "3": "DOCK_DET_N",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U8",
+      "value": "BAT54C",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.8-BR",
+      "nets": [
+        "$1N420",
+        "RTC_INT_ESP",
+        "RTC_INT_N"
+      ],
+      "group": "rtc",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "2": "$1N420",
+        "1": "RTC_INT_ESP",
+        "3": "RTC_INT_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U12",
+      "value": "SN74AHCT1G125DBVR",
+      "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "nets": [
+        "$1N640",
+        "GND",
+        "RGB_5V",
+        "RGB_DATA"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "4": "$1N640",
+        "5": "RGB_5V",
+        "2": "RGB_DATA",
+        "1": "GND",
+        "3": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U9",
+      "value": "TPS22918TDBVRQ1",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "nets": [
+        "$1N350",
+        "$1N352",
+        "EPD_3V3",
+        "EPD_PWR_CTL",
+        "GND",
+        "VCC_3V3"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "5": "$1N350",
+        "4": "$1N352",
+        "6": "EPD_3V3",
+        "3": "EPD_PWR_CTL",
+        "1": "VCC_3V3",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "Q2",
+      "value": "SI1308EDL-T1-BE3",
+      "footprint": "SOT-323_L2.0-W1.3-P1.30-LS2.1-BR",
+      "nets": [
+        "$1N65",
+        "GDR",
+        "RESE"
+      ],
+      "group": "epd",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "3": "$1N65",
+        "1": "GDR",
+        "2": "RESE"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U6",
+      "value": "TPS2116DRLR",
+      "footprint": "SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL",
+      "nets": [
+        "$1N626",
+        "$1N627",
+        "GND",
+        "POGO_5V_RAW",
+        "TYPEC_VBUS_RAW",
+        "VBUS_5V"
+      ],
+      "group": "usb_power",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "4": "$1N626",
+        "8": "$1N627",
+        "6": "POGO_5V_RAW",
+        "3": "TYPEC_VBUS_RAW",
+        "5": "TYPEC_VBUS_RAW",
+        "2": "VBUS_5V",
+        "7": "VBUS_5V",
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW5",
+      "value": "TS-1187A-B-A-B",
+      "footprint": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+      "nets": [
+        "GND",
+        "KEY_ACTION_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "KEY_ACTION_N",
+        "3": "GND",
+        "4": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "SW6",
+      "value": "TS-1187A-B-A-B",
+      "footprint": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+      "nets": [
+        "GND",
+        "KEY_BACK_N"
+      ],
+      "group": "buttons",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "KEY_BACK_N",
+        "3": "GND",
+        "4": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP1",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "VRTC_AON"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VRTC_AON"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP2",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "TP_RTC_CLK"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "TP_RTC_CLK"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP3",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "AXP_VMID"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "AXP_VMID"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP4",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "$1N627"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "$1N627"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP5",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "VBUS_5V"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VBUS_5V"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP6",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "EPD_PWR_CTL"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EPD_PWR_CTL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP7",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "VSYS"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP8",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "MIC_3V3"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "MIC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP10",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "VCC_3V3"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VCC_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP15",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "FLASH_3V3"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "FLASH_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP16",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "RGB_5V"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "RGB_5V"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP17",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "GND"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP18",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "PREVGH"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "PREVGH"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP19",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "PREVGL"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "PREVGL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP22",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "EPD_3V3"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EPD_3V3"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP24",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "I2C_SCL"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "I2C_SCL"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP25",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "I2C_SDA"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "I2C_SDA"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP26",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "MIC_CLK"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "MIC_CLK"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP27",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "MIC_DATA"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "MIC_DATA"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP28",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "PWR_OK"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "PWR_OK"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP29",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "EN_RST"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "EN_RST"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP30",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "AXP_IRQ_N"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "AXP_IRQ_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP31",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "RTC_INT_N"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "RTC_INT_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP32",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "RTC_INT_ESP"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "RTC_INT_ESP"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "TP33",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "DOCK_DET_N"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "DOCK_DET_N"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "VCOM1",
+      "value": "{Value}",
+      "footprint": "Test-Point-0.5mm",
+      "nets": [
+        "VCOM"
+      ],
+      "group": "testpoints",
+      "netlistValue": "{Value}",
+      "valueSource": "netlist",
+      "pinNets": {
+        "1": "VCOM"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "USB1",
+      "value": "TYPE-C 16PIN 2MD(073)",
+      "footprint": "USB-C-SMD_TYPE-C-16PIN-2MD-073",
+      "nets": [
+        "$1N225",
+        "$1N226",
+        "GND",
+        "TYPEC_VBUS_RAW",
+        "USB_DM",
+        "USB_DP"
+      ],
+      "group": "usb_power",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "B5": "$1N225",
+        "A5": "$1N226",
+        "A4B9": "TYPEC_VBUS_RAW",
+        "B4A9": "TYPEC_VBUS_RAW",
+        "A7": "USB_DM",
+        "B7": "USB_DM",
+        "A6": "USB_DP",
+        "B6": "USB_DP",
+        "13": "GND",
+        "14": "GND",
+        "A1B12": "GND",
+        "B1A12": "GND"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U11",
+      "value": "DRV2605LDGSR",
+      "footprint": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL",
+      "nets": [
+        "$1N101",
+        "GND",
+        "I2C_SCL",
+        "I2C_SDA",
+        "M_OUT+",
+        "M_OUT-",
+        "VSYS"
+      ],
+      "group": "haptic",
+      "netlistValue": "{Value}' ,",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "$1N101",
+        "2": "I2C_SCL",
+        "3": "I2C_SDA",
+        "9": "M_OUT-",
+        "7": "M_OUT+",
+        "4": "GND",
+        "8": "GND",
+        "5": "VSYS",
+        "10": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U2",
+      "value": "ESP32-S3-WROOM-1 (suffix unconfirmed)",
+      "footprint": "WIRELM-SMD_ESP32-S3-WROOM-1",
+      "nets": [
+        "$1N232",
+        "$1N233",
+        "AXP_IRQ_N",
+        "BUSY",
+        "D/C",
+        "DOCK_DET_N",
+        "EN_RST",
+        "EPD_CS_N",
+        "ESP_BOOT0",
+        "GND",
+        "I2C_SCL",
+        "I2C_SDA",
+        "IMU_INT2",
+        "IO1",
+        "IO10",
+        "IO11",
+        "IO12",
+        "IO15",
+        "IO16",
+        "IO19",
+        "IO20",
+        "IO5",
+        "KEY_RECORD_N",
+        "MIC_CLK",
+        "MIC_DATA",
+        "REC_LED_N",
+        "RES",
+        "RGB_BOOST_EN",
+        "RGB_DATA",
+        "RTC_INT_ESP",
+        "SPI2_MISO",
+        "TF_CS_N",
+        "VCC_3V3"
+      ],
+      "group": "mcu",
+      "netlistValue": "2.4GHz",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "37": "$1N232",
+        "36": "$1N233",
+        "23": "AXP_IRQ_N",
+        "32": "D/C",
+        "4": "DOCK_DET_N",
+        "3": "EN_RST",
+        "31": "EPD_CS_N",
+        "27": "ESP_BOOT0",
+        "25": "I2C_SCL",
+        "24": "I2C_SDA",
+        "22": "IMU_INT2",
+        "38": "KEY_RECORD_N",
+        "11": "MIC_CLK",
+        "12": "MIC_DATA",
+        "35": "REC_LED_N",
+        "7": "RGB_BOOST_EN",
+        "6": "RGB_DATA",
+        "17": "RTC_INT_ESP",
+        "21": "SPI2_MISO",
+        "10": "TF_CS_N",
+        "2": "VCC_3V3",
+        "34": "BUSY",
+        "1": "GND",
+        "40": "GND",
+        "41": "GND",
+        "39": "IO1",
+        "18": "IO10",
+        "19": "IO11",
+        "20": "IO12",
+        "8": "IO15",
+        "9": "IO16",
+        "13": "IO19",
+        "14": "IO20",
+        "5": "IO5",
+        "33": "RES"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U17",
+      "value": "TPS61099DRVR",
+      "footprint": "WSON-6_L2.0-W2.0-P0.65-TL-EP",
+      "nets": [
+        "$1N632",
+        "$1N634",
+        "GND",
+        "RGB_5V",
+        "RGB_BOOST_EN",
+        "VSYS"
+      ],
+      "group": "rgb",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "3": "$1N632",
+        "5": "$1N634",
+        "2": "RGB_5V",
+        "4": "RGB_BOOST_EN",
+        "1": "GND",
+        "7": "GND",
+        "6": "VSYS"
+      },
+      "assemblyVerified": false
+    },
+    {
+      "reference": "U7",
+      "value": "TPD1E10B06DPYR",
+      "footprint": "X1SON-2_L1.0-W0.6-P0.65-BI-1",
+      "nets": [
+        "GND",
+        "POGO_5V_RAW"
+      ],
+      "group": "usb_power",
+      "netlistValue": "{Value}",
+      "valueSource": "schematic-pdf-label",
+      "pinNets": {
+        "1": "POGO_5V_RAW",
+        "2": "GND"
+      },
+      "assemblyVerified": false
+    }
+  ],
+  "limitations": [
+    "No component has been physically accepted by this document or software metadata.",
+    "Netlist and schematic describe intended wiring, not solder continuity, substitutions, voltage ratings or actual population.",
+    "User reports only one of R12/R15 fitted; this addresses the assembly choice but is not an independent inspection. Both fitted would short VRTC_AON to ground.",
+    "User reports SID 3.68-inch panel. New schematic matches the documented SE0368 candidate through reversed FPC numbering n -> 25-n; verify exact panel marking, contact face and physical continuity before activation.",
+    "Candidate UC8279 BUSY polarity is active-low; old SSD1680 active-high sequencing and old GDEY027 acceptance do not apply.",
+    "User reports the same previous 1040 LRA actuator. Its old parameters are retained as operator evidence; IN/TRIG pin4 is grounded in the new netlist; actual solder continuity and vibration remain unverified.",
+    "RGB footprint name and component value suffix differ; exact installed SK6805 variant and RGB order require verification.",
+    "ESP32 module suffix, internal flash and PSRAM capacity must be read from actual device; external NOR capacity does not establish MCU internal flash size.",
+    "Passive parts, protection devices, connectors and power circuitry need visual inspection and/or instruments; software cannot individually certify them."
+  ]
+}

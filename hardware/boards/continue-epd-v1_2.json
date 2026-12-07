@@ -1,0 +1,586 @@
+{
+  "id": "continue-epd-v1_2",
+  "profileVersion": 3,
+  "source": {
+    "file": "SCH_Schematic3_2_2026-09-15.pdf",
+    "sha256": "91562F7183239CD90B62BBE5CE045CF917C52F9C308D78D5377ACF50F32D0D8A",
+    "page": 1,
+    "drawingTitle": "墨水屏V1.2_修改FPC位置",
+    "drawingUpdated": "2026-09-14",
+    "verification": "schematic-plus-live-usb-side-key-evidence-2026-09-22"
+  },
+  "mcu": {
+    "target": "esp32s3",
+    "reference": "U30",
+    "reportedModule": "ESP32-S3-WROOM-1-N16R2",
+    "otherReportedModule": "ESP32-S3-WROOM-1-N16R8",
+    "reportedModuleSource": "User report plus esptool capacity probe; schematic U30 has no full suffix.",
+    "verifiedModule": null,
+    "verifiedFlashBytes": 16777216,
+    "detectedPsramBytes": 2097152,
+    "flashProbe": "esptool-2026-09-21-manufacturer-0x46-device-0x4018",
+    "psramEnabled": false
+  },
+  "gpio": {
+    "KEY_LEFT_N": 1,
+    "KEY_RIGHT_N": 2,
+    "EPD_BUSY": 4,
+    "EPD_RES": 5,
+    "EPD_DC": 6,
+    "SD_CS_HOST_N": 7,
+    "TP_INT": 8,
+    "RTC_INT_ESP": 9,
+    "SD_CS_ALIAS_N": 10,
+    "SPI_MOSI": 11,
+    "SPI_SCLK": 12,
+    "SPI_MISO": 13,
+    "EPD_CS_N": 14,
+    "IMU_INT2": 15,
+    "MIC_CLK": 16,
+    "MIC_DATA": 17,
+    "KEY_RECORD_N": 18,
+    "USB_DM": 19,
+    "USB_DP": 20,
+    "PWR_IRQ_N": 21,
+    "SD_DET_N": 38,
+    "TP_RST": 39,
+    "WS2812_DATA": 40,
+    "KEY_BACK_N": 41,
+    "KEY_ACTION_N": 42,
+    "UART_TX": 43,
+    "UART_RX": 44,
+    "I2C_SDA": 47,
+    "I2C_SCL": 48
+  },
+  "reservedGpio": [
+    0, 3, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 45, 46
+  ],
+  "buttons": {
+    "left": {
+      "net": "KEY_LEFT_N",
+      "reference": "SW13",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "externalPullupOhms": 10000,
+      "installed": false
+    },
+    "right": {
+      "net": "KEY_RIGHT_N",
+      "reference": "SW18",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "externalPullupOhms": 10000,
+      "installed": true
+    },
+    "action": {
+      "net": "KEY_ACTION_N",
+      "reference": "SW15",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "externalPullupOhms": 10000,
+      "installed": true
+    },
+    "back": {
+      "net": "KEY_BACK_N",
+      "reference": "SW16",
+      "kind": "momentary",
+      "activeLevel": 0,
+      "externalPullupOhms": 10000,
+      "installed": true
+    },
+    "record": {
+      "net": "KEY_RECORD_N",
+      "reference": "SW20",
+      "kind": "maintained",
+      "activeLevel": 0,
+      "externalPullupOhms": 100000,
+      "installed": true
+    },
+    "power": {
+      "net": "PWRON",
+      "reference": "SW17",
+      "kind": "pmic",
+      "gpio": null,
+      "pmicPin": 30,
+      "installed": true
+    }
+  },
+  "inputTiming": {
+    "pollMs": 10,
+    "debounceMs": 30,
+    "pageHoldMs": 550
+  },
+  "i2c": {
+    "frequencyHz": 100000,
+    "externalPullupOhms": 4700,
+    "expected": [
+      {
+        "name": "AXP2101",
+        "reference": "U2",
+        "address": 52
+      },
+      {
+        "name": "PCF85063A",
+        "reference": "U35",
+        "address": 81
+      },
+      {
+        "name": "DRV2605L",
+        "reference": "U20",
+        "address": 90
+      },
+      {
+        "name": "QMI8658A",
+        "reference": "U3",
+        "address": 107
+      }
+    ],
+    "touchAddress": 56
+  },
+  "sharedSpi": {
+    "sdChipSelectNet": "SD_CS_HOST_N",
+    "inactiveAliasNet": "SD_CS_ALIAS_N",
+    "epdChipSelectNet": "EPD_CS_N",
+    "csAliasResistors": ["R86", "R77"],
+    "policy": "never-drive-both-cs-aliases"
+  },
+  "power": {
+    "controller": "AXP2101",
+    "mainRail": "VCC_3V3",
+    "mainChannel": "DCDC1",
+    "microphoneChannel": "ALDO1",
+    "epdEnableChannel": "ALDO2",
+    "ledEnableChannel": "ALDO3",
+    "epdSwitch": "U38 TPS22918",
+    "ledSwitch": "U39 TPS22918",
+    "enableVia": "pmic-ldo-not-gpio",
+    "writesEnabled": false,
+    "aldoSetpointMv": 3300,
+    "aldoChannels": ["ALDO1", "ALDO2", "ALDO3"],
+    "applyAldoOnBoot": true
+  },
+  "epd": {
+    "connector": "FPC2",
+    "pins": 24,
+    "panel": "GDEY027T91",
+    "touchInstalled": false,
+    "controller": "SSD1680Z8",
+    "specResolution": [264, 176],
+    "displayProfileId": "gdey027t91-portrait-mono-v1",
+    "orientation": "portrait-logical-device-reverses-y",
+    "ramWidth": 176,
+    "ramHeight": 264,
+    "monochromeFrameBytes": 5808,
+    "driverReference": "https://raw.githubusercontent.com/gooddisplayshare/ESP32epdx/main/examples/2-Colors%20%28BW%29/2.7/GDEY027T91/EPD.h",
+    "initializationReference": "https://github.com/gooddisplayshare/ESP32epdx/blob/main/examples/2-Colors%20%28BW%29/2.7/GDEY027T91/EPD.cpp",
+    "busyActiveLevel": 1,
+    "resetActiveLevel": 0,
+    "chipSelectActiveLevel": 0,
+    "spiWires": 4,
+    "bs1Level": 0,
+    "logicProbeEnabled": true,
+    "refreshEnabled": false,
+    "oneShotRefreshEnabled": true,
+    "oneShotRefreshCommand": "epd refresh-once rework-confirmed",
+    "oneShotRefreshBasis": [
+      "operator-reported-reference-rework-2026-09-21",
+      "measured-epd-3v3-about-3v3",
+      "observed-0x12-busy-cycle",
+      "repeated-0x2f-read-0x01"
+    ],
+    "lanV2PageSession": {
+      "version": 5,
+      "contractDefined": true,
+      "implementationValidated": false,
+      "enabledAfterGate": true,
+      "transport": "lan-v2",
+      "usbRole": "initial-provisioning-and-developer-diagnostics",
+      "desktopUsbArm": {
+        "ipc": "provision_epd_session",
+        "operatorActionRequired": true,
+        "automaticAfterProvision": false,
+        "commands": [
+          "epd ui-session developer-disarm",
+          "epd rail",
+          "epd reset confirmed",
+          "epd status confirmed",
+          "epd ui-session rework-confirmed"
+        ],
+        "reports": "developer-revalidation-and-rearm-only",
+        "purpose": "developer-only-revalidation",
+        "requiredForNormalBoot": false
+      },
+      "frameFormat": "CTF1",
+      "refreshMode": "baseline-diff-planned-skip-window-partial-full-frame-partial-full",
+      "transfer": "ctf1-complete-5808-byte-frame-for-every-published-revision",
+      "plannerInput": "new-complete-frame-plus-last-confirmed-physical-baseline",
+      "plannedModes": [
+        "skip",
+        "window-partial",
+        "full-frame-partial",
+        "full"
+      ],
+      "actualOutcomes": [
+        "skipped-unchanged",
+        "activated-window-partial",
+        "activated-full-frame-partial",
+        "activated-full",
+        "failed"
+      ],
+      "partialLimit": 3,
+      "partialLimitScope": "shared-successful-window-and-full-frame-partial-streak",
+      "idleSleepSeconds": 120,
+      "unchanged": "skip",
+      "unchangedAck": "reuse-valid-physical-baseline-no-new-busy-cycle",
+      "staleRevision": "reject-lower-within-cache-epoch",
+      "activeRailPolicy": "keep-aldo2-enabled-until-idle-or-fault",
+      "partialEligibility": "automatic-per-revision-from-valid-baseline-dirty-region-and-shared-partial-budget",
+      "partialAssociationLimitation": "key-cause-not-used-action-back-side-navigation-and-computer-updates-follow-the-same-planner",
+      "partialRevisionAssociationExpiryMs": 0,
+      "partialRevisionAssociationConsumption": "not-applicable-baseline-comparison-runs-for-every-new-revision",
+      "dirtyRegion": "minimal-changed-pixel-bounds-rounded-outward-to-certified-controller-window-boundaries",
+      "windowPartial": {
+        "status": "experimental",
+        "eligibility": "valid-baseline-nonempty-dirty-region-certified-window-boundaries-and-shared-partial-budget",
+        "preActivationFallback": "full",
+        "postActivationFailure": "invalidate-baseline-no-further-panel-command-no-ack-next-accepted-current-frame-full"
+      },
+      "actionBackRefreshPolicy": "same-baseline-dirty-region-and-budget-planner-not-forced-full",
+      "fullRefreshTriggers": [
+        "initial",
+        "idle-resume",
+        "baseline-invalid",
+        "fault-recovery-next-attempt",
+        "partial-limit",
+        "window-partial-ineligible-or-preactivation-fallback",
+        "driver-policy"
+      ],
+      "maxFullRefreshesPerBoot": 6,
+      "maxRefreshAttemptsPerBoot": 24,
+      "attemptCountPoint": "master-activation-0x20-request-accepted",
+      "minRefreshIntervalMs": 0,
+      "minRefreshIntervalBasis": "none-busy-high-low-serializes-activations",
+      "maxInFlightFrames": 1,
+      "pendingFrameSlots": 1,
+      "newFrameWhileBusy": "replace-pending-with-latest",
+      "pendingNavigationSlots": 1,
+      "pendingNavigationKeys": ["left", "right"],
+      "navigationWhileBusy": "replace-pending-side-navigation-during-display-key-http-or-awaiting-display-with-latest",
+      "keyResultFrameGate": "successful-key-waits-for-newer-display-ack",
+      "pendingNavigationTimeoutMs": 2000,
+      "pendingNavigationTimeoutBasis": "newer-frame-arrival-not-refresh-duration",
+      "pendingNavigationTimeout": "discard-with-explicit-log-no-stale-replay",
+      "dispatchPendingNavigation": "after-current-revision-display-ack",
+      "actionBackWhileBusy": "reject-no-stale-replay",
+      "fullRefreshSequence": [
+        "write-0x24-full-frame",
+        "write-0x26-full-frame",
+        "update-0x22-0xF7",
+        "activate-0x20"
+      ],
+      "windowPartialRefreshSequence": [
+        "derive-and-certify-byte-aligned-window-from-dirty-region",
+        "program-window-and-cursor",
+        "write-window-bytes-selected-from-complete-ctf1-frame",
+        "activate-certified-window-waveform"
+      ],
+      "fullFramePartialRefreshSequence": [
+        "reset",
+        "border-0x3C-0x80",
+        "write-0x24-full-frame",
+        "update-0x22-0xFF",
+        "activate-0x20"
+      ],
+      "successSequence": [
+        "busy-high",
+        "busy-low",
+        "commit-frame-baseline",
+        "keep-aldo2-enabled-during-active-window"
+      ],
+      "idleCleanupSequence": [
+        "deep-sleep-0x10-0x01",
+        "delay-100ms",
+        "gpio-low",
+        "aldo2-disable-and-readback",
+        "invalidate-frame-baseline"
+      ],
+      "failureCleanup": "no-more-panel-commands-gpio-low-aldo2-disable-and-readback",
+      "fatalPowerOffFailure": "disarm-session-requires-reboot-and-gates",
+      "exclusiveI2cWhileArmed": true,
+      "exclusiveI2cAfterFatalUntilReboot": true,
+      "exclusiveI2cWhen": "ui-session-armed-or-aldo2-power-off-unverified",
+      "conflictingLocalCommands": [
+        "i2c",
+        "pmic",
+        "pmic-keytest",
+        "haptic-inspect",
+        "led-chase",
+        "mic-capture",
+        "mic-slot-compare",
+        "mic-i2s-std",
+        "mic-record-test"
+      ],
+      "automaticRetry": false,
+      "displayAck": "busy-high-low-for-activated-revision-or-valid-identical-baseline",
+      "displayAckActualOutcome": {
+        "field": "actual_outcome",
+        "required": false,
+        "compatibility": "old-desktop-may-ignore-and-ctf1-frame-format-is-unchanged",
+        "diagnosticOnly": true,
+        "successRequirements": "activated-outcomes-require-matching-complete-busy-cycle-skip-requires-identical-valid-physical-baseline",
+        "failureRequirement": "failed-must-use-ok-false-or-omit-success-ack"
+      },
+      "displayAckFailure": "retry-same-revision-if-still-current",
+      "displayAckSuperseded": "discard-buffered-navigation-and-replan-latest-revision-from-committed-physical-baseline",
+      "productAutoActivation": {
+        "enabled": true,
+        "certifiedBoardProfile": "continue-epd-v1_2",
+        "certifiedDisplayProfile": "gdey027t91-portrait-mono-v1",
+        "bootPrerequisites": [
+          "pmic-identity",
+          "aldo2-safeoff-write-and-readback"
+        ],
+        "powersPanelAtBoot": false,
+        "firstFrameChecks": [
+          "controller-reset",
+          "stable-status-0x2f-0x01",
+          "busy-high-low"
+        ],
+        "failure": "disarm-until-reboot-and-offer-developer-diagnostics"
+      }
+    },
+    "verification": "operator-reported-one-shot-visual-pass-2026-09-21",
+    "datasheet": {
+      "file": "GDEY027T91 official product/driver reference",
+      "pinoutPage": 10,
+      "polarityPage": 11,
+      "referenceCircuitPage": 33,
+      "url": "https://www.good-display.com/companyfile/1488.html",
+      "productUrl": "https://www.good-display.com/product/432.html"
+    },
+    "refreshBlockedBy": [
+      "certified-auto-arm-and-long-page-partial-not-yet-hardware-validated"
+    ],
+    "referenceChanges": [
+      {
+        "reference": "L3",
+        "asDrawn": "10uH",
+        "panelReference": "47uH; reference rated current 500mA; verify Isat/DCR"
+      },
+      {
+        "reference": "R51",
+        "asDrawn": "0.47ohm",
+        "panelReference": "2.2ohm; 1%; >=0.05W"
+      },
+      {
+        "reference": "R52",
+        "asDrawn": "10kohm",
+        "panelReference": "1Mohm; 1%; >=0.05W"
+      },
+      {
+        "reference": "C39",
+        "asDrawn": "4.7uF on pin4 named VGL",
+        "panelReference": "DNP; pin4 is NC and must remain open"
+      },
+      {
+        "reference": "C45",
+        "asDrawn": "4.7uF on pin19 VPP",
+        "panelReference": "DNP; test-only VPP left open in reference"
+      },
+      {
+        "reference": "C36",
+        "asDrawn": "4.7uF",
+        "panelReference": "1uF >=25V X5R/X7R (PREVGH)"
+      },
+      {
+        "reference": "C40",
+        "asDrawn": "4.7uF on pin5 named VGH",
+        "panelReference": "1uF >=25V X5R/X7R; rename net to VSH2"
+      },
+      {
+        "reference": "C41",
+        "asDrawn": "4.7uF",
+        "panelReference": "1uF >=25V X5R/X7R (VCI reference)"
+      },
+      {
+        "reference": "C42",
+        "asDrawn": "4.7uF",
+        "panelReference": "1uF >=25V X5R/X7R (VSL)"
+      }
+    ],
+    "fpcSignals": [
+      "NC",
+      "GDR",
+      "RESE",
+      "NC",
+      "VSH2",
+      "TSCL",
+      "TSDA",
+      "BS1",
+      "BUSY",
+      "RES_N",
+      "DC",
+      "CS_N",
+      "SCLK",
+      "SDI",
+      "VDDIO",
+      "VCI",
+      "VSS",
+      "VDD",
+      "VPP_TEST",
+      "VSH1",
+      "VGH",
+      "VSL",
+      "VGL",
+      "VCOM"
+    ]
+  },
+  "touch": {
+    "connector": "FPC4",
+    "installed": false,
+    "controller": null,
+    "supply": "VCC_3V3",
+    "fpcSignals": ["GND", "INT", "RST", "VDD", "SCL", "SDA"],
+    "address": 56,
+    "addressVerification": "not-applicable-no-touch-panel-installed",
+    "addressSource": "https://www.good-display.com/companyfile/929.html",
+    "driverEnabled": false
+  },
+  "haptic": {
+    "driver": "DRV2605L",
+    "actuator": "1040 Z-axis LRA (supplier listing; exact manufacturer MPN unavailable)",
+    "ratedVoltageVrms": 2.5,
+    "compatibleVoltageRangeV": [1.8, 3.0],
+    "resonantFrequencyHz": 175,
+    "resonantFrequencyToleranceHz": 10,
+    "listingTypicalFrequencyHz": 170,
+    "coilResistanceOhms": 10,
+    "coilResistanceTolerancePercent": 2,
+    "maxCurrentRmsMa": 250,
+    "driveEnabled": false,
+    "inspectEnabled": true,
+    "inspectCommand": "haptic inspect",
+    "inspectionIsReadOnly": true
+  },
+  "led": {
+    "part": "WS2812C-V6",
+    "count": 5,
+    "rail": "WS2812_3V3",
+    "driveEnabled": false,
+    "diagnosticEnabled": true,
+    "diagnosticValidated": false,
+    "diagnosticCommand": "led chase rail-3v3-confirmed",
+    "solidDiagnosticCommand": "led solid-green-3s rail-3v3-confirmed",
+    "dataHighDiagnosticCommand": "led data-high-5s rail-3v3-confirmed",
+    "requiresMeasuredRails": ["WS_PWR_CTL", "WS2812_3V3"],
+    "requiresNoAbnormalHeat": true,
+    "gpioMustStartLow": true,
+    "colorOrderCandidate": "GRB",
+    "testBrightness": 8,
+    "brightnessScale": 255,
+    "solidColorCandidate": "green",
+    "solidBrightness": 64,
+    "solidHoldMs": 3000,
+    "dataHighHoldMs": 5000,
+    "testStepMs": 250,
+    "sequenceOrder": ["led-index", "red", "green", "blue"],
+    "finalState": "all-zero-latched-and-gpio40-low",
+    "reports": "sequence-sent-only",
+    "requiresVisualAcceptance": true
+  },
+  "microphone": {
+    "part": "IM69D128SV01XTMA1",
+    "interface": "PDM",
+    "lrSelect": null,
+    "captureEnabled": false,
+    "diagnosticCaptureEnabled": true,
+    "diagnosticCommands": [
+      "mic capture lr-low rail-3v3-confirmed",
+      "mic capture lr-high rail-3v3-confirmed"
+    ],
+    "diagnosticSlotCompareCommands": [
+      "mic slot-compare lr-low rail-3v3-confirmed",
+      "mic slot-compare lr-high rail-3v3-confirmed"
+    ],
+    "temporaryStandardI2s": {
+      "diagnosticCommands": [
+        "mic i2s-std capture h5-2-ws-free lr-low rail-3v3-confirmed u21-removed",
+        "mic i2s-std capture h5-2-ws-free lr-high rail-3v3-confirmed u21-removed"
+      ],
+      "moduleMarking": "NP0557441-unverified",
+      "format": "philips",
+      "sampleRateHz": 16000,
+      "bitsPerSlot": 32,
+      "bclkHz": 1024000,
+      "bclkGpio": 16,
+      "dataInGpio": 17,
+      "wsGpio": 44,
+      "headers": {
+        "bclk": "H4-4",
+        "data": "H4-3",
+        "ws": "H5-2",
+        "vdd": "H2-2"
+      },
+      "requiresU21Removed": true,
+      "requiresWsNetUndriven": true,
+      "storesAudio": false,
+      "uploadsAudio": false
+    },
+    "diagnosticRecordCommands": [
+      "mic record-test lr-low rail-3v3-confirmed",
+      "mic record-test lr-high rail-3v3-confirmed"
+    ],
+    "sampleRateHz": 16000,
+    "pdmClockHz": 2048000,
+    "captureMs": 3000,
+    "discardMs": 100,
+    "storesAudio": false,
+    "diagnosticStoresTestAudio": true,
+    "uploadsAudio": false
+  },
+  "storage": {
+    "physicalFlashBytes": 16777216,
+    "configuredFlashBytes": 16777216,
+    "appPartitionBytes": 2097152,
+    "internalPartition": {
+      "label": "recording",
+      "offset": 2162688,
+      "sizeBytes": 14614528,
+      "filesystem": "fatfs-wear-levelling"
+    },
+    "backendPriority": ["sd", "internal", "none"],
+    "tfAutomaticProbeEnabled": false,
+    "tfBlockedBy": [
+      "R94-removed",
+      "sd-cmd-pullup",
+      "dual-cs",
+      "shared-spi-unpowered-epd"
+    ],
+    "pcmBytesPerSecond": 32000,
+    "slowMinimumBytesPerSecond": 48000,
+    "reserveBytes": 262144,
+    "lowRemainingSeconds": 60,
+    "criticalRemainingSeconds": 15,
+    "lowFreePercent": 20,
+    "automaticDelete": false,
+    "encryptedAtRest": false
+  },
+  "diagnostics": {
+    "outputsEnabled": false,
+    "allowKnownAddressI2cProbeOnRequest": true,
+    "publishesDisplayConfirmation": false
+  },
+  "openIssues": [
+    "confirm-module-marking",
+    "pmic-power-review",
+    "sd-r94-power",
+    "sd-dual-cs-path",
+    "sd-cmd-pullup",
+    "sd-epd-shared-spi",
+    "microphone-lr-physical-confirmation",
+    "haptic-trigger-floating",
+    "actuator-exact-mpn",
+    "panel-reference-circuit-rework",
+    "rtc-crystal-load"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "esp32s3-t01-bench",
+  "profileVersion": 2,
+  "assembly": "ESP32-S3 development board + Good Display T01 adapter + GDEY027T91-T21",
+  "wiringBasis": "Matches custom V1.2 schematic GPIO allocation by user request; T01 power and pullups remain separate",
+  "gpioReference": "hardware/boards/continue-epd-v1_2.json",
+  "source": {
+    "adapterManual": "https://v4.cecdn.yun300.cn/100001_1909185148/ESP32-T01%20Specification-0510.pdf",
+    "panel": "https://www.good-display.cn/product/252.html",
+    "displayCode": "https://github.com/gooddisplayshare/ESP32epdx/blob/main/examples/2-Colors%20%28BW%29/2.7/GDEY027T91/EPD.cpp",
+    "touchCode": "https://www.good-display.com/companyfile/929.html"
+  },
+  "target": "esp32s3",
+  "reportedModule": "ESP32-S3-WROOM-1-N16R8",
+  "psramEnabled": false,
+  "supplyVolts": 3.3,
+  "gpio": {
+    "SPI_MOSI": 11,
+    "SPI_SCLK": 12,
+    "EPD_CS_N": 14,
+    "EPD_DC": 6,
+    "EPD_RES": 5,
+    "EPD_BUSY": 4,
+    "I2C_SDA": 47,
+    "I2C_SCL": 48,
+    "TP_RST": 39,
+    "TP_INT": 8,
+    "KEY_ACTION_N": 42,
+    "KEY_LEFT_N": 1,
+    "KEY_RIGHT_N": 2,
+    "KEY_BACK_N": 41,
+    "USB_DM": 19,
+    "USB_DP": 20
+  },
+  "connections": [
+    {
+      "net": "3V3",
+      "adapter": "P6-3 / 3.3V",
+      "esp": "3V3"
+    },
+    {
+      "net": "GND",
+      "adapter": "P6-4 / GND",
+      "esp": "GND"
+    },
+    {
+      "net": "SPI_MOSI",
+      "adapter": "P6-5 / SPI MOSI"
+    },
+    {
+      "net": "SPI_SCLK",
+      "adapter": "P6-7 / SPI SCK"
+    },
+    {
+      "net": "EPD_CS_N",
+      "adapter": "P7-8 / T7 / CS"
+    },
+    {
+      "net": "EPD_DC",
+      "adapter": "P7-7 / T6 / D-C"
+    },
+    {
+      "net": "EPD_RES",
+      "adapter": "P7-6 / T5 / RES"
+    },
+    {
+      "net": "EPD_BUSY",
+      "adapter": "P7-5 / T4 / BUSY"
+    },
+    {
+      "net": "I2C_SDA",
+      "adapter": "P8-4 / A5 / SDA"
+    },
+    {
+      "net": "I2C_SCL",
+      "adapter": "P8-3 / A4 / SCL"
+    },
+    {
+      "net": "TP_RST",
+      "adapter": "P8-2 / A3 / RST"
+    },
+    {
+      "net": "TP_INT",
+      "adapter": "P8-1 / A0 / INT"
+    }
+  ],
+  "adapter": {
+    "displayConnector": "P2",
+    "touchConnector": "P4 (2.7)",
+    "reseOhms": 3,
+    "reseJumper": "按 P1 丝印拨到 3Ω；仅在三针跳帽版本中，按用户原图短接 2–3"
+  },
+  "epd": {
+    "model": "GDEY027T91-T21",
+    "controller": "SSD1680Z8",
+    "width": 176,
+    "height": 264,
+    "frameBytes": 5808,
+    "busyActiveLevel": 1,
+    "spiFrequencyHz": 1000000,
+    "busyTimeoutMs": 10000,
+    "refreshRequiresConsoleCommand": true
+  },
+  "touch": {
+    "model": "FT6336U",
+    "address": 56,
+    "frequencyHz": 100000,
+    "pollMs": 30,
+    "autoRefreshOnMovement": false
+  },
+  "keys": {
+    "activeLevel": 0,
+    "internalPullups": true,
+    "debounceMs": 30,
+    "pageHoldMs": 550,
+    "pollMs": 10,
+    "installed": {
+      "left": false,
+      "right": true,
+      "action": true,
+      "back": true,
+      "power": true
+    }
+  },
+  "networkEnabled": true,
+  "publishesDisplayConfirmation": true,
+  "benchExtensions": {
+    "POWER_KEY_N": 40
+  }
+}

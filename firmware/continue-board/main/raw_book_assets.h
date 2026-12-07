@@ -1,0 +1,14 @@
+#pragma once
+
+#define CB_RAW_BOOK_BYTES_MAX (20u * 1024u * 1024u)
+#define CB_RAW_READER_FONT_BYTES (8u + 65536u * 32u)
+#define CB_RAW_READER_FONT_SHA "cdc223febbf6e7cd1c2c785cf7241fc8444d236958620b859c4a6b28d44282ca"
+
+#ifdef CB_BOARD_V3_NON_TOUCH
+#define CB_RAW_SHARP_FONT_NAME "reader-font-24.bin"
+#define CB_RAW_SHARP_FONT_BYTES (8u + 65536u * 72u)
+#define CB_RAW_SHARP_FONT_SHA "0de0c20e7c5cc6d6fa16fa4c31604a406fd71f0fb085c708e63b0868222ce800"
+#define CB_RAW_LARGE_FONT_NAME "reader-font-28.bin"
+#define CB_RAW_LARGE_FONT_BYTES (8u + 65536u * 112u)
+#define CB_RAW_LARGE_FONT_SHA "63a36c23aeef690534a6f6d7fce20559e731274cc63f5ad5d56692030b3c30ae"
+#endif

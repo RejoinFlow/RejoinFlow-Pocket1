@@ -1,0 +1,12 @@
+**/build/
+**/__pycache__/
+.toolchains/
+firmware/continue-board/sdkconfig
+firmware/continue-board/sdkconfig.old
+*.log
+*.cbf
+*.continue-firmware
+*.elf
+*.map
+.env
+.env.*

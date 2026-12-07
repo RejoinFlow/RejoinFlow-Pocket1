@@ -1,0 +1,9 @@
+# Keep generated contracts byte-for-byte stable on Windows and Unix runners.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.zip binary
+*.jpg binary
+*.pdf binary
+*.bin binary
+*.epub binary
